@@ -16,7 +16,9 @@ Not yet specified. For Amazon, audiences are primarily search/intent (keywords) 
 - Meta Ads: connected — Pure Croft France Account — Active (not the focus of this chat)
 - LinkedIn Ads: not connected
 - TikTok Ads: not connected
-- **Amazon Ads: not connected** — connect at https://adspirer.ai/connections?platform=amazon_ads
+- **Amazon Ads: not connected** via Adspirer — https://adspirer.ai/connections?platform=amazon_ads
+- Preferred alternate (Ryze declined / paid): Amazon’s official Ads MCP — not installed in this chat yet (`https://advertising-ai.amazon.com/mcp` NA; EU/FE regional URLs if needed)
+- Do not use Ryze AI for this workspace unless the user asks again
 - ChatGPT Ads: not connected
 - Microsoft Advertising: not connected
 - Walmart Connect: not connected
