@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "amazon-ads": {
+      "url": "https://advertising-ai-eu.amazon.com/mcp"
+    },
+    "amazon-selling-partner": {
+      "url": "https://sellingpartner-ai.amazon.com/mcp"
+    }
+  }
+}
