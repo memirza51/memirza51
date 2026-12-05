@@ -10,6 +10,7 @@
 - User labeled this conversation as the Amazon manager chat (2026-12-05)
 - Declined Ryze AI auth (2026-12-05) — considers Ryze paid; do not use or re-prompt Ryze
 - Asked for a non-Adspirer Amazon connector when Adspirer Amazon is unavailable
+- 2026-12-05: Added `.cursor/mcp.json` for Amazon official Ads MCP (EU). User must still enable/auth the connector in Cursor Cloud Agents MCP UI — agent cannot register account-level MCP servers.
 
 ## Decision Log
 - 2026-12-05: Bootstrapped BRAND.md + STRATEGY.md; chat renamed to "Amazon Ads Manager"

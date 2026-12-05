@@ -17,7 +17,10 @@ Not yet specified. For Amazon, audiences are primarily search/intent (keywords) 
 - LinkedIn Ads: not connected
 - TikTok Ads: not connected
 - **Amazon Ads: not connected** via Adspirer — https://adspirer.ai/connections?platform=amazon_ads
-- Preferred alternate (Ryze declined / paid): Amazon’s official Ads MCP — not installed in this chat yet (`https://advertising-ai.amazon.com/mcp` NA; EU/FE regional URLs if needed)
+- Preferred alternate (Ryze declined / paid): Amazon’s official Ads MCP
+  - Project config: `.cursor/mcp.json` → EU endpoint `https://advertising-ai-eu.amazon.com/mcp` (Pure Croft France)
+  - NA / FE if needed: `https://advertising-ai.amazon.com/mcp` · `https://advertising-ai-fe.amazon.com/mcp`
+  - Cloud Agents: add the same URL as a custom HTTP MCP server, then complete Login with Amazon (requires Amazon Ads API / LwA app access)
 - Do not use Ryze AI for this workspace unless the user asks again
 - ChatGPT Ads: not connected
 - Microsoft Advertising: not connected
