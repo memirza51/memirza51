@@ -1,7 +1,12 @@
 # The Karak Brief — Monetization Strategy
 
 Binding directives for turning The Karak Brief into a profitable media product.
-Last updated: 2026-12-08
+Last updated: 2026-12-08 (buyer focus: PR + marketing agencies)
+
+## Buyer focus (binding)
+
+**Now:** sell only to **PR, communications, and marketing agencies** in UAE + Saudi (and regional networks with local desks).  
+**Later (explicit unlock):** smaller D2C / brand-direct pitches — only after Founding Partner seats are filled or Phase 3 rates are live, whichever the founder confirms.
 
 ## Reality check (today)
 
@@ -13,33 +18,35 @@ Last updated: 2026-12-08
 
 ## North star
 
-Become the default Monday placement for Gulf PR agencies pitching finance and corporate clients — then raise rates as proof compounds.
+Become the default Monday placement for Gulf PR and marketing agencies pitching finance and corporate clients — then raise rates as proof compounds.
 
 **90-day cash target:** SAR 15,000–25,000 recognized revenue  
 **12-month target:** SAR 15,000+/month run-rate from sponsorships + packs (paid subs secondary)
 
 ## Revenue mix (priority order)
 
-1. **B2B sponsorship (primary)** — Quick Sip, Headline Brew, Agency Pack sold to PR agencies and brand comms teams.
-2. **Retainer seats** — monthly “always-on” slot for 1–2 agency groups (higher LTV).
+1. **Agency sponsorship (primary)** — Quick Sip, Headline Brew, Agency Pack sold to PR / communications / marketing agencies.
+2. **Agency retainer seats** — monthly “always-on” slot for 1–2 agency groups (higher LTV).
 3. **Audience products (secondary)** — paid Substack tier only after free list is stronger; do not block growth now.
-4. **Later** — briefings / private WhatsApp for founders; event partner slots; corporate site licenses.
+4. **Later (after agency channel works)** — D2C / smaller brand-direct; then briefings, event slots, corporate licenses.
 
 ## Binding CONSTRAINTS
 
+- CONSTRAINT: **Buyer = PR + marketing agencies only** until founder unlocks D2C. No outbound to brand-direct / D2C founders in Phases 1–3.
 - CONSTRAINT: Never regenerate the media kit PDF. Use `outreach/The_Karak_Brief_Media_Kit.pdf` only until a deliberate v2 kit is approved.
 - CONSTRAINT: Create campaigns / placements paused until payment or written PO is confirmed — except the one free Founding Partner Quick Sip per agency.
-- CONSTRAINT: Cap free Quick Sips at **10 total Founding Partners**. After 10, every placement is paid (or paid pack).
+- CONSTRAINT: Cap free Quick Sips at **10 total Founding Partners** (agencies). After 10, every placement is paid (or paid pack).
 - CONSTRAINT: Do not discount below Founding rates for new agencies after the 10 seats fill.
 - CONSTRAINT: Every paid or free placement must produce a results snapshot (opens + tracked clicks) within 48 hours of send.
 - CONSTRAINT: Editorial trust first — sponsored copy is rewritten into Karak voice; no raw press-release dumps.
 
 ## Binding AVOIDS
 
+- AVOID: Pitching smaller D2C / brand-direct accounts before the PR/marketing-agency channel is converting.
 - AVOID: Spray-and-pray outreach without a Thursday → Monday booking CTA.
 - AVOID: Leading with “SAR 150” as the hero number in first emails (it signals low-status). Lead with audience + free trial + pack value; rates live in the kit.
 - AVOID: Paid subscriptions before ~1,000 engaged free subscribers.
-- AVOID: Selling lifestyle/F&B placements that dilute the finance-executive brand unless tagged clearly as secondary.
+- AVOID: Selling lifestyle/F&B placements that dilute the finance-executive brand unless an agency brings them as a client story.
 - AVOID: Multi-week negotiations without a booked Monday date.
 
 ## Offer ladder (how we sell)
@@ -80,9 +87,10 @@ Become the default Monday placement for Gulf PR agencies pitching finance and co
 ### Phase 3 — Scale rates (days 61–90)
 - Close Founding Partner window once 10 free seats used OR day 90, whichever first.
 - Move standard rates up (Quick Sip SAR 350 / Headline SAR 750 / Pack SAR 1,200).
-- Land 1 monthly retainer (agency network or in-house brand).
+- Land 1 monthly retainer with an agency network.
 - Only then evaluate a paid Substack tier (archive + Friday deal memo).
 - Target: SAR 15k–25k cumulative; clear path to SAR 10k+/month.
+- **D2C unlock gate:** do not start brand-direct / smaller D2C pitching until this phase is hit and founder confirms. Keep selling to PR + marketing agencies through the raise.
 
 ## Weekly operating rhythm
 
