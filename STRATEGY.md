@@ -111,10 +111,39 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 - New subscribers / week
 - Founding seats remaining (of 10)
 
+## Audience growth (binding alongside sales)
+
+Reader growth and agency sales run in parallel. Growth is for list size + social proof; buyers stay PR + marketing agencies.
+
+### Binding growth rules
+- CONSTRAINT: Do not buy subscriber dumps or spam LinkedIn groups.
+- CONSTRAINT: Do not post Karak Brief content from PureCroftFrance / unrelated personal brands. Use Mohammed’s LinkedIn and a dedicated Karak X account if created.
+- CONSTRAINT: Cross-promos only with Gulf / finance / corporate newsletters (audience fit > raw size).
+- AVOID: Diluting voice with lifestyle-only content just for reach.
+- AVOID: Growth partnerships that require D2C brand-direct selling before the agency channel converts.
+
+### Weekly growth rhythm
+| Day | Growth work |
+|---|---|
+| Mon | Publish; LinkedIn teaser with UTM; restack on Substack Notes; WhatsApp/Telegram one-liner to personal finance groups |
+| Tue–Wed | 2 cross-promo / collab emails; reply to Notes comments |
+| Thu | Confirm placements; ask booking agencies to forward the issue to their client |
+| Fri | Review Substack + LinkedIn referral stats; log what drove subs |
+
+### Growth plays (priority)
+1. LinkedIn Monday teaser every issue (drafts in `outreach/SOCIAL-DRAFTS.md`).
+2. Newsletter recommendation swaps (tracker in `outreach/GROWTH.md`).
+3. “Forward to a colleague in DIFC/KAFD” footer in every issue.
+4. MEPRA / PRCA MENA visibility + one guest quote pitch / month (Arabian Business / Zawya).
+5. Ask every warm agency contact to subscribe personally.
+
+Detail + templates: `outreach/GROWTH.md` and `outreach/SOCIAL-DRAFTS.md`.
+
 ## Immediate actions (this week)
 
-1. Reply to Shakespeare with a specific client + Monday date ask.
-2. Reply to Sherif Ghanem (Ruder Finn) with free Quick Sip booking for next Monday.
-3. Email Seven Media leadershipteam@sevenmedia.ae (Matt OOO).
-4. Stand up a simple CRM sheet of all contacted agencies + status.
-5. After first 3 paid packs, draft media kit v2 with raised rates (keep v1 frozen until then).
+1. Wait on Shakespeare release for Mon 15 Dec; nudge Thu AM if silent.
+2. Wait on Sherif (Ruder Finn) Teams slot pick — times already offered (Wed/Thu/Sun GST).
+3. Hold Jan slot for JRN if they don’t send a Dec release.
+4. Keep CRM current; follow up “sent” agencies on Dec 15.
+5. Paste Monday LinkedIn teaser after next publish; chase cross-promo replies.
+6. After first 3 paid packs, draft media kit v2 with raised rates (keep v1 frozen until then).
