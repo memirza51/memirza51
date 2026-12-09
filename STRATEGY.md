@@ -92,10 +92,20 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 - Target: SAR 15k–25k cumulative; clear path to SAR 10k+/month.
 - **D2C unlock gate:** do not start brand-direct / smaller D2C pitching until this phase is hit and founder confirms. Keep selling to PR + marketing agencies through the raise.
 
+## Daily standup (binding)
+
+Every day at **09:30 Europe/Paris**, deliver the standup in chat per `outreach/DAILY-STANDUP.md`:
+1. What was done yesterday  
+2. Next actions today  
+3. Strategy check / decisions for Pure  
+
+Save dated copies under `outreach/standups/` when useful. Timer name: `karak-brief-daily-standup-0930-paris`.
+
 ## Weekly operating rhythm
 
 | Day | Work |
 |---|---|
+| Daily 09:30 Paris | Standup report (yesterday / next / strategy) |
 | Sun | Draft Monday issue; insert booked placements |
 | Mon | Publish 7:30 AM GST; post LinkedIn teaser; send snapshots for last week’s sponsors |
 | Tue–Wed | Outreach batch (new, ramp toward 20/day) + warm follow-ups |
