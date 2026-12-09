@@ -62,7 +62,7 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 
 ## Funnel (operate this weekly)
 
-1. **Outbound** — 15 agencies / day max, personalized, kit attached, Thursday deadline.
+1. **Outbound** — ramp to **20 agencies / day** max (was 15; raise slowly, do not jump straight from quiet days to 20). Personalized, kit attached, Thursday deadline. **Coverage goal:** every PR / communications agency with a UAE or Saudi desk — track in `outreach/MASTER-PR-AGENCIES-UAE-SAUDI.json` + `outreach/COVERAGE.md`; check `in:sent to:` before any new pitch.
 2. **Warm reply** — same day: ask for ONE client release + link for next Monday’s free Quick Sip.
 3. **Free placement runs** — polish copy, publish, send snapshot within 48h.
 4. **Close** — “Here’s your snapshot. Lock Agency Pack (4 placements / SAR 400) before founding seats close.”
@@ -98,7 +98,7 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 |---|---|
 | Sun | Draft Monday issue; insert booked placements |
 | Mon | Publish 7:30 AM GST; post LinkedIn teaser; send snapshots for last week’s sponsors |
-| Tue–Wed | Outreach batch (new) + warm follow-ups |
+| Tue–Wed | Outreach batch (new, ramp toward 20/day) + warm follow-ups |
 | Thu | Placement intake deadline; polish + confirm Friday |
 | Fri | Invoices, pipeline CRM update, next week calendar |
 
