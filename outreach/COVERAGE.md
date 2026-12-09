@@ -47,3 +47,5 @@ Networks & majors already in Sent before this wave: ASDA'A BCW, SEC Newgate, Cic
 4. Log in `CRM.csv` + SENT-LOG.
 
 Pure events / pure video shops (e.g. Studio52, enso Arabia) stay lower priority unless they also sell PR retainers.
+
+| Action Global Press | Press@actionprgroup.com |
