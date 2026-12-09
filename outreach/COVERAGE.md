@@ -49,3 +49,4 @@ Networks & majors already in Sent before this wave: ASDA'A BCW, SEC Newgate, Cic
 Pure events / pure video shops (e.g. Studio52, enso Arabia) stay lower priority unless they also sell PR retainers.
 
 | Action Global Press | Press@actionprgroup.com |
+| Massive Media (Mariam) | mariam@massivemediame.com |
