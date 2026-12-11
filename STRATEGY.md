@@ -94,12 +94,13 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 
 ## Daily standup (binding)
 
-Every day at **09:30 Europe/Paris**, deliver the standup in chat per `outreach/DAILY-STANDUP.md`:
-1. What was done yesterday  
-2. Next actions today  
-3. Strategy check / decisions for Pure  
+Every day at **09:30 Europe/Paris**, deliver the daily report **in chat** per `outreach/DAILY-STANDUP.md`:
+1. Yesterday — what I did  
+2. Today — what I will do  
+3. Next 7 days — week plan  
+4. Strategy check / one decision for Pure  
 
-Save dated copies under `outreach/standups/` when useful. Timer name: `karak-brief-daily-standup-0930-paris`.
+Save dated copies under `outreach/standups/`. Timer: `karak-brief-daily-standup-0930-paris` (08:30 UTC = 09:30 Paris in winter).
 
 ## Weekly operating rhythm
 

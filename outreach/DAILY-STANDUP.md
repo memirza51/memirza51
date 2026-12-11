@@ -1,28 +1,27 @@
-# Karak Brief — daily standup (09:30 Europe/Paris)
+# Karak Brief — daily report (09:30 Europe/Paris)
 
-Every morning at **09:30 Paris time**, post a short standup in chat with three sections. Persist a dated copy under `outreach/standups/YYYY-MM-DD.md` when useful.
+Every day at **09:30 Paris time**, post this report in chat. Save a copy under `outreach/standups/YYYY-MM-DD.md`.
 
-## Format (always use this)
+## Format (always use this — four sections)
 
-### 1. Yesterday
-- Emails sent (count + notable recipients)
+### 1. Yesterday — what I did
+- Emails sent (count + notable)
 - Replies processed / warm moves
 - Placements booked or run
-- Growth / social / other
+- Growth / other
 
-### 2. Next actions (today)
+### 2. Today — what I will do
+- Warm follow-ups first
 - Max **20** new agency emails
-- Warm follow-ups with a dated Monday ask
-- Any Thu → Mon placement intake
-- Growth (LinkedIn teaser only on publish day; cross-promo follows)
+- Placement intake / issue prep if relevant
+- Any Pure decisions needed today
 
-### 3. Strategy check (discuss)
-- Are we still agency-only (PR + marketing)?
-- Founding seats left (of 10)
-- Pipeline: who is closest to a free Quick Sip → Agency Pack?
-- One decision needed from Pure (if any)
+### 3. This week — what I will do over the next 7 days
+- Mon / Tue–Wed / Thu / Fri–Sun plan in bullets
+- Pipeline targets (who we’re trying to close)
+- Publish + LinkedIn on Monday if applicable
 
-## Binding
-- Cap outbound at 20 new agency emails/day (ramp, not blast).
-- Original media kit only.
-- Buyer = PR + marketing agencies until Pure unlocks D2C.
+### 4. Strategy check (discuss)
+- Agency-only still? Founding seats left?
+- Closest path to Agency Pack cash
+- One clear question for Pure
