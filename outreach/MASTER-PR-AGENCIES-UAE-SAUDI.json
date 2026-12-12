@@ -1,0 +1,617 @@
+[
+  {
+    "name": "Action Global Communications UAE",
+    "email": "uae@actionprgroup.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Action Global Communications KSA",
+    "email": "ksa@actionprgroup.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Advert One",
+    "email": "info@advert1.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "APCO Middle East",
+    "email": "info@apcoworldwide.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "ASDA'A BCW",
+    "email": "info.asdaa@bcw-global.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Alisa PR",
+    "email": "alisa@alisapr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Aurora Advertising",
+    "email": "contact@auroraadvertising.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Bluefish",
+    "email": "annie.thomas@bluefish-me.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Borouj Consulting",
+    "email": "info@boroujconsulting.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Brazen PR UAE",
+    "email": "uae@wearebrazenpr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Brazen MENA",
+    "email": "hello@brazenmena.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Brave Agency",
+    "email": "f.janin@brave-agency.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Bridge of Minds",
+    "email": "info@bridgeofminds.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Brunswick UAE",
+    "email": "uaeoffice@brunswickgroup.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Brunswick Saudi",
+    "email": "riyadh@brunswickgroup.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Burson Middle East",
+    "email": "info@bursonglobal.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Cicero & Bernay",
+    "email": "info@cbpr.me",
+    "country": "UAE"
+  },
+  {
+    "name": "Cosmopole",
+    "email": "info@cosmopole.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Definition Agency",
+    "email": "younes@definitionagency.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Edelman UAE",
+    "email": "info@edelman.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Edelman Saudi",
+    "email": "riyadh@edelman.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Elaqat",
+    "email": "info@elaqat.com.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "Entourage",
+    "email": "info@entourageintl.com",
+    "country": "UAE"
+  },
+  {
+    "name": "FleishmanHillard",
+    "email": "lucy.obrien@fleishman.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Four Communications",
+    "email": "mena@fourcommunications.com",
+    "country": "UAE"
+  },
+  {
+    "name": "FRWD",
+    "email": "info@frwd.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "FTI Consulting Riyadh",
+    "email": "middleeast@fticonsulting.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Gambit",
+    "email": "Jamal@gambit.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Golin MENA",
+    "email": "info@golin-mena.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Hanover Communications",
+    "email": "middleeast@hanovercomms.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Havas PR ME",
+    "email": "dana.tahir@havasprme.com",
+    "country": "UAE"
+  },
+  {
+    "name": "HFA Consultancy",
+    "email": "info@hfaconsultancy.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Hill+Knowlton MENAT",
+    "email": "MENAT@hkstrategies.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "House of Comms",
+    "email": "talk@houseofcomms.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Hype Communications",
+    "email": "dubai@hype-communications.com",
+    "country": "UAE"
+  },
+  {
+    "name": "IAM",
+    "email": "info@iam-me.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Impact Porter Novelli",
+    "email": "hello@ipn.ae",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "In2 Consulting",
+    "email": "in2@in2consulting.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Instinctif Partners",
+    "email": "middleeast@instinctif.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Ishraq Communications",
+    "email": "osama@ishraqcomms.com",
+    "country": "UAE"
+  },
+  {
+    "name": "JEDAR",
+    "email": "info@jedar-agency.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "JRN Consultancy",
+    "email": "pr@jrnconsultancy.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Jummar PR",
+    "email": "hello@jummar.co",
+    "country": "Saudi"
+  },
+  {
+    "name": "Katch International Dubai",
+    "email": "dubai@katchthis.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Katch International Riyadh",
+    "email": "riyadh@katchthis.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Keene PR",
+    "email": "ellie@keenepr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Kekst CNC",
+    "email": "dubai@kekstcnc.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Kreab Riyadh",
+    "email": "riyadh@kreab.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Legends PR",
+    "email": "info@legends.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "Leidar",
+    "email": "Andreas.keller@leidar.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Linkviva",
+    "email": "sayhello@linkviva.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Matrix Dubai",
+    "email": "talk@matrixdubai.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Memac Ogilvy",
+    "email": "info@memacogilvy.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "MSL Middle East",
+    "email": "info@mslgroup.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Orient Planet Group",
+    "email": "business@orientplanet.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Pella Dynamics",
+    "email": "info@pelladynamics.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Pencell PR",
+    "email": "info@pencellpr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Performance Comms",
+    "email": "admin@performancecomms.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Plus1 Comms",
+    "email": "anna@plus1comms.com",
+    "country": "UAE"
+  },
+  {
+    "name": "POP Communications",
+    "email": "info@popcomms.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "PR Arabia",
+    "email": "info@prarabia.me",
+    "country": "Saudi"
+  },
+  {
+    "name": "PRHub",
+    "email": "office@prhub.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Quill Communications",
+    "email": "info@quillmena.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Rootz Communication",
+    "email": "info@adsrootz.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Ruder Finn Atteline",
+    "email": "hello@ruderfinnatteline.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "SEC Newgate ME",
+    "email": "info@secnewgate.ae",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Seven Media",
+    "email": "leadershipteam@sevenmedia.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Shadani Consulting",
+    "email": "info@shadaniconsulting.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Shakespeare Communications",
+    "email": "ananda@shakespearecomms.com",
+    "country": "UAE"
+  },
+  {
+    "name": "SOAR PR",
+    "email": "hello@soar-pr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "SOCIATE",
+    "email": "hello@sociate.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "SOCIALEYEZ",
+    "email": "info@socialeyez.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Soul Communications",
+    "email": "info@soulcommunications.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Spark Publicity",
+    "email": "info@sparkpublicity.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Spread Comms",
+    "email": "Hello@SpreadComms.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Sticky Ginger",
+    "email": "hello@stickyginger.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Story PR",
+    "email": "tellme@story-pr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Teneo",
+    "email": "info@teneo.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "The Boutique PR",
+    "email": "info@theboutiquepr.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "The Qode",
+    "email": "info@theqode.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "The Qode KSA",
+    "email": "ksa@theqode.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "TishTash",
+    "email": "info@tishtash.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "TOH PR",
+    "email": "wonderful@tohpr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "TRACCS",
+    "email": "info@traccs.net",
+    "country": "Saudi"
+  },
+  {
+    "name": "Umami Communications",
+    "email": "taste@umamicomms.com",
+    "country": "UAE"
+  },
+  {
+    "name": "W7Worldwide",
+    "email": "info@w7worldwide.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Weber Shandwick UAE",
+    "email": "ghaleb.zeidan@omc.com",
+    "country": "UAE"
+  },
+  {
+    "name": "White Label Media",
+    "email": "hello@whitelabelmedia.me",
+    "country": "UAE"
+  },
+  {
+    "name": "Whitewater PR",
+    "email": "prem@whitewaterpr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Yardstick Marketing",
+    "email": "info@yardstick-marketing.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Yugen PR",
+    "email": "pr@yugenpr.me",
+    "country": "UAE"
+  },
+  {
+    "name": "BUZWAY",
+    "email": "info@buzway.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Current Global MENAT",
+    "email": "hello@currentglobal.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Custard",
+    "email": "hello@welikecustard.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Empyre Communications",
+    "email": "stephanie.farah@empyrecommunications.com",
+    "country": "UAE"
+  },
+  {
+    "name": "EPIC KSA",
+    "email": "info@epic-ksa.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "ePage Global",
+    "email": "info@epageglobal.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Prodigy Marketing",
+    "email": "info@prodigymarketingagency.com",
+    "country": "UAE"
+  },
+  {
+    "name": "SPS Affinity",
+    "email": "caroline@spsaffinity.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Sandstone Media",
+    "email": "info@sandstonemedia.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Seen Media",
+    "email": "info@seenmedia.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "SOCIALEYEZ alt",
+    "email": "hello@socialeyez.com",
+    "country": "UAE"
+  },
+  {
+    "name": "MVM",
+    "email": "hello@mvm-co.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Those Guys",
+    "email": "monbelle@thoseguys.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Absolute CG",
+    "email": "info@absolutecg.net",
+    "country": "UAE"
+  },
+  {
+    "name": "All Details",
+    "email": "info@alldetails.net",
+    "country": "UAE"
+  },
+  {
+    "name": "Active DMC",
+    "email": "info@activedmc.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Market Buzz",
+    "email": "mbi@themarketbuzz.net",
+    "country": "UAE"
+  },
+  {
+    "name": "Inspirat",
+    "email": "pr@inspirat.us",
+    "country": "UAE"
+  },
+  {
+    "name": "New Perspective Media",
+    "email": "marketing@newperspectivemedia.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Viola",
+    "email": "marketing@viola.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Social Shop Dubai",
+    "email": "annie@socialshopdubai.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Markettiers",
+    "email": "cheryl.king@markettiers.com",
+    "country": "UAE"
+  },
+  {
+    "name": "PC Agency",
+    "email": "middleeast@pc.agency",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "PCOM Group",
+    "email": "info@pcomgroup.net",
+    "country": "Saudi"
+  },
+  {
+    "name": "PENCIL",
+    "email": "hello@pencil.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "Q Communications",
+    "email": "info@qcommunications.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "The Guild",
+    "email": "hello@theguild.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Active Communications",
+    "email": "info@active.com.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Hotwire ME",
+    "email": "hello@active.com.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Kekst CNC Riyadh",
+    "email": "Riyadh@kekstcnc.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Action Global Communications Press",
+    "email": "Press@actionprgroup.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Massive Media",
+    "email": "mariam@massivemediame.com",
+    "country": "UAE"
+  }
+]

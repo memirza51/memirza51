@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Elaqat",
+    "email": "info@elaqat.com.sa",
+    "angle": "public relations and media communications work"
+  },
+  {
+    "name": "Advert One",
+    "email": "info@advert1.com",
+    "angle": "financial communications and investor relations work"
+  },
+  {
+    "name": "JEDAR",
+    "email": "info@jedar-agency.com",
+    "angle": "media crisis and reputation work"
+  },
+  {
+    "name": "Prodigy Marketing Agency",
+    "email": "info@prodigymarketingagency.com",
+    "angle": "marketing and PR work"
+  },
+  {
+    "name": "SPS Affinity",
+    "email": "caroline@spsaffinity.com",
+    "greeting": "Hi Caroline,",
+    "angle": "hospitality PR and communications work"
+  },
+  {
+    "name": "Empyre Communications",
+    "email": "stephanie.farah@empyrecommunications.com",
+    "greeting": "Hi Stephanie,",
+    "angle": "PR and communications work"
+  },
+  {
+    "name": "JRN Consultancy",
+    "email": "pr@jrnconsultancy.com",
+    "angle": "PR and communications work"
+  },
+  {
+    "name": "KPR / Keene PR",
+    "email": "ellie@keenepr.com",
+    "greeting": "Hi Ellie,",
+    "angle": "PR work"
+  },
+  {
+    "name": "Soul Communications",
+    "email": "info@soulcommunications.ae",
+    "angle": "F&B and hospitality PR work"
+  },
+  {
+    "name": "ePage Global",
+    "email": "info@epageglobal.com",
+    "angle": "PR and brand communications work across Saudi"
+  },
+  {
+    "name": "EPIC",
+    "email": "info@epic-ksa.com",
+    "angle": "event and PR work across Saudi"
+  },
+  {
+    "name": "Pencell PR",
+    "email": "info@pencellpr.com",
+    "angle": "PR and events work across the region"
+  },
+  {
+    "name": "Weber Shandwick UAE",
+    "email": "ghaleb.zeidan@omc.com",
+    "greeting": "Hi Ghaleb,",
+    "angle": "PR and communications work"
+  },
+  {
+    "name": "Umami Communications",
+    "email": "marjorie@umamicomms.com",
+    "greeting": "Hi Marjorie,",
+    "angle": "F&B and hospitality PR work"
+  },
+  {
+    "name": "White Label Media",
+    "email": "hello@whitelabelmedia.me",
+    "angle": "PR and media work"
+  }
+]
