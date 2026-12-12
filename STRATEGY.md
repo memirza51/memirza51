@@ -13,7 +13,7 @@ Last updated: 2026-12-08 (buyer focus: PR + marketing agencies)
 - Product: weekly Gulf business Substack for finance / corporate leaders (KAFD, DIFC, ADGM).
 - Proof points already used in sales: Monday 7:30 AM GST, ~28% open rate, ~60% KSA / 35% UAE, hundreds of subscribers.
 - Offer live: Founding Partner — first Quick Sip free; locked rates from SAR 150 / Headline SAR 300 / Agency Pack SAR 400.
-- Pipeline: 100+ PR agencies contacted across UAE + Saudi. Warm replies from Shakespeare Communications, Ruder Finn Atteline, JRN Consultancy.
+- Pipeline: 100+ PR agencies contacted across UAE + Saudi. Warm replies from Ruder Finn Atteline, JRN Consultancy (Shakespeare Communications: **do not contact** — Pure directive 12 Dec).
 - Bottleneck: agencies are filing us for later, not buying. SAR 150 looks like a flyer rate, not a media product. Free-first without a paid next step stalls cash.
 
 ## North star
@@ -39,6 +39,7 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 - CONSTRAINT: Do not discount below Founding rates for new agencies after the 10 seats fill.
 - CONSTRAINT: Every paid or free placement must produce a results snapshot (opens + tracked clicks) within 48 hours of send.
 - CONSTRAINT: Editorial trust first — sponsored copy is rewritten into Karak voice; no raw press-release dumps.
+- CONSTRAINT: **Do not message Ananda Shakespeare / Shakespeare Communications** (`ananda@shakespearecomms.com`). Leave the thread alone unless Pure explicitly reopens it.
 
 ## Binding AVOIDS
 
@@ -73,7 +74,7 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 
 ### Phase 1 — Cash ignition (days 1–21)
 - Close 3 free Founding Partner placements that convert to paid packs.
-- Priority warm leads: Shakespeare, Ruder Finn (Sherif), Seven Media leadership, any agency that replied.
+- Priority warm leads: Ruder Finn (Sherif), Darshana/TishTash, Seven Media leadership, any agency that replied (not Shakespeare).
 - Build one-pager rate card + invoice template + booking form (Google Form / Typeform).
 - Kill weak CTAs: every reply must propose a specific Monday date.
 - Target: SAR 1,200–2,000 cash (3 packs) + 3 public proof placements.
@@ -152,9 +153,9 @@ Detail + templates: `outreach/GROWTH.md` and `outreach/SOCIAL-DRAFTS.md`.
 
 ## Immediate actions (this week)
 
-1. Wait on Shakespeare release for Mon 15 Dec; nudge Thu AM if silent.
-2. Wait on Sherif (Ruder Finn) Teams slot pick — times already offered (Wed/Thu/Sun GST).
-3. Hold Jan slot for JRN if they don’t send a Dec release.
-4. Keep CRM current; follow up “sent” agencies on Dec 15.
+1. **Do not contact Shakespeare / Ananda** (Pure stop order 12 Dec).
+2. Wait on Sherif (Ruder Finn) to return — WhatsApp / Teams already offered.
+3. Hold Jan slot for JRN if they don’t send a Dec release; chase Darshana only if she sends a finance-angle release.
+4. Keep CRM current; follow up “sent” agencies on Dec 15–16.
 5. Paste Monday LinkedIn teaser after next publish; chase cross-promo replies.
 6. After first 3 paid packs, draft media kit v2 with raised rates (keep v1 frozen until then).
