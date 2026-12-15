@@ -10,6 +10,7 @@ Goal: every PR / communications agency with a UAE or Saudi desk gets a Karak Bri
 
 ## Operating rules
 - Daily outbound ramp toward **20** new agency emails/day (not another 100+ blast day).
+- **Pure 15 Dec:** stop mass follow-up waves — outbound = never-emailed desks only (`outreach/NEW-TARGETS.json` + Gmail `in:sent to:` check).
 - Never regenerate the media kit — use `outreach/The_Karak_Brief_Media_Kit.pdf` only.
 - Master roster: `outreach/MASTER-PR-AGENCIES-UAE-SAUDI.json` (~120 named desks).
 - ~180+ Free PR placement emails already in Sent across the campaign.
@@ -50,3 +51,20 @@ Pure events / pure video shops (e.g. Studio52, enso Arabia) stay lower priority 
 
 | Action Global Press | Press@actionprgroup.com |
 | Massive Media (Mariam) | mariam@massivemediame.com |
+
+## New-only wave (15 Dec 2026) — never emailed before
+| Agency | Email |
+|---|---|
+| Edelman Saudi | riyadh@edelman.com |
+| Teneo | info@teneo.com |
+| Buzway | info@buzway.com |
+| Sandstone Media | info@sandstonemedia.com |
+| The Market Buzz | mbi@themarketbuzz.net |
+| New Perspective Media | marketing@newperspectivemedia.com |
+| Viola | marketing@viola.ae |
+| Social Shop Dubai | annie@socialshopdubai.ae |
+| Markettiers | cheryl.king@markettiers.com |
+| SOCIALEYEZ (hello@) | hello@socialeyez.com |
+| HFA Consultancy Riyadh | riyadh@hfaconsultancy.com |
+| OBA PR | info@obapr.com |
+| Sherpa Communications | info@sherpacomms.com |

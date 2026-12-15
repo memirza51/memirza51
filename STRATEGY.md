@@ -63,7 +63,8 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 
 ## Funnel (operate this weekly)
 
-1. **Outbound** — ramp to **20 agencies / day** max (was 15; raise slowly, do not jump straight from quiet days to 20). Personalized, kit attached, Thursday deadline. **Coverage goal:** every PR / communications agency with a UAE or Saudi desk — track in `outreach/MASTER-PR-AGENCIES-UAE-SAUDI.json` + `outreach/COVERAGE.md`; check `in:sent to:` before any new pitch.
+1. **Outbound** — ramp to **20 agencies / day** max (was 15; raise slowly, do not jump straight from quiet days to 20). Personalized, kit attached, Thursday deadline. **Coverage goal:** every PR / communications agency with a UAE or Saudi desk — track in `outreach/MASTER-PR-AGENCIES-UAE-SAUDI.json` + `outreach/COVERAGE.md`; check `in:sent to:` before any new pitch.  
+   - CONSTRAINT (Pure 15 Dec): **Stop mass follow-up waves.** Daily outbound = **new people / never-emailed desks only** (warm replies still get same-day handling).
 2. **Warm reply** — same day: ask for ONE client release + link for next Monday’s free Quick Sip.
 3. **Free placement runs** — polish copy, publish, send snapshot within 48h.
 4. **Close** — “Here’s your snapshot. Lock Agency Pack (4 placements / SAR 400) before founding seats close.”
@@ -153,9 +154,9 @@ Detail + templates: `outreach/GROWTH.md` and `outreach/SOCIAL-DRAFTS.md`.
 
 ## Immediate actions (this week)
 
-1. **Do not contact Shakespeare / Ananda** (Pure stop order 12 Dec).
-2. Wait on Sherif (Ruder Finn) to return — WhatsApp / Teams already offered.
-3. Hold Jan slot for JRN if they don’t send a Dec release; chase Darshana only if she sends a finance-angle release.
-4. Keep CRM current; follow up “sent” agencies on Dec 15–16.
+1. **Do not contact Shakespeare / Ananda** (Pure stop order 12 Dec). CompassPoint booked Mon 21 Dec via Nichole.
+2. **No mass follow-ups** — outbound = new never-emailed desks only (Pure 15 Dec).
+3. Wait on Sherif (Ruder Finn) to return — WhatsApp / Teams already offered.
+4. Keep CRM current; expand master list when new UAE/Saudi PR desks are found.
 5. Paste Monday LinkedIn teaser after next publish; chase cross-promo replies.
 6. After first 3 paid packs, draft media kit v2 with raised rates (keep v1 frozen until then).
