@@ -1,80 +1,122 @@
 [
   {
-    "email": "riyadh@edelman.com",
-    "name": "Edelman Saudi",
+    "email": "reem@tpra.me",
+    "name": "TPRA",
+    "country": "UAE",
+    "angle": "strategic PR and communications in Dubai"
+  },
+  {
+    "email": "hello@sfactorme.com",
+    "name": "S Factor",
+    "country": "UAE",
+    "angle": "PR and marketing communications in Dubai"
+  },
+  {
+    "email": "hello@dash-pr.com",
+    "name": "DASH Consultancy",
+    "country": "UAE",
+    "angle": "hospitality PR in the GCC"
+  },
+  {
+    "email": "info@8ballconsulting.com",
+    "name": "8Ball Consulting",
     "country": "Saudi",
-    "angle": "communications and PR work in Riyadh"
+    "angle": "strategic communications in Riyadh"
   },
   {
-    "email": "info@teneo.com",
-    "name": "Teneo",
-    "country": "UAE/Saudi",
-    "angle": "strategic communications work across the Middle East"
-  },
-  {
-    "email": "info@buzway.com",
-    "name": "Buzway",
-    "country": "UAE",
-    "angle": "PR and communications work"
-  },
-  {
-    "email": "info@sandstonemedia.com",
-    "name": "Sandstone Media",
-    "country": "UAE",
-    "angle": "PR and media work"
-  },
-  {
-    "email": "mbi@themarketbuzz.net",
-    "name": "The Market Buzz",
-    "country": "UAE",
-    "angle": "communications and marketing work"
-  },
-  {
-    "email": "marketing@newperspectivemedia.com",
-    "name": "New Perspective Media",
-    "country": "UAE",
-    "angle": "PR and marketing work"
-  },
-  {
-    "email": "marketing@viola.ae",
-    "name": "Viola",
-    "country": "UAE",
-    "angle": "marketing and communications work"
-  },
-  {
-    "email": "annie@socialshopdubai.ae",
-    "name": "Social Shop Dubai",
-    "country": "UAE",
-    "angle": "social and communications work"
-  },
-  {
-    "email": "cheryl.king@markettiers.com",
-    "name": "Markettiers",
-    "country": "UAE",
-    "angle": "PR and communications work"
-  },
-  {
-    "email": "hello@socialeyez.com",
-    "name": "SOCIALEYEZ (hello@)",
-    "country": "UAE",
-    "angle": "PR and social communications work"
-  },
-  {
-    "email": "riyadh@hfaconsultancy.com",
-    "name": "HFA Consultancy Riyadh",
+    "email": "info@istabraqlimited.com",
+    "name": "Istabraq",
     "country": "Saudi",
-    "angle": "luxury PR and communications in Riyadh"
+    "angle": "PR and corporate communications in Riyadh"
   },
   {
-    "email": "info@obapr.com",
-    "name": "OBA PR",
-    "country": "UAE",
-    "angle": "PR and communications work"
+    "email": "info@marumgp.com",
+    "name": "MARUM",
+    "country": "Saudi",
+    "angle": "PR and communications in Saudi Arabia"
   },
   {
-    "email": "info@sherpacomms.com",
-    "name": "Sherpa Communications",
+    "email": "info@mv-pr.com",
+    "name": "Media Vision PR",
+    "country": "Saudi",
+    "angle": "PR in Riyadh"
+  },
+  {
+    "email": "info@z-adv.com",
+    "name": "Z Company",
+    "country": "Saudi",
+    "angle": "advertising and PR in Riyadh"
+  },
+  {
+    "email": "info@infcomms.com",
+    "name": "Influential Communication",
+    "country": "Saudi",
+    "angle": "PR and communications in Riyadh"
+  },
+  {
+    "email": "hello@placecomms.com",
+    "name": "Place Communications",
     "country": "UAE",
-    "angle": "PR and communications work"
+    "angle": "strategic communications in Abu Dhabi"
+  },
+  {
+    "email": "info@commapr.com",
+    "name": "Comma Agency",
+    "country": "Saudi",
+    "angle": "PR and communications in Jeddah"
+  },
+  {
+    "email": "hello@jcrads.com",
+    "name": "JCRADS & Partners",
+    "country": "UAE",
+    "angle": "boutique PR in Dubai"
+  },
+  {
+    "email": "info@epicdxb.com",
+    "name": "Epic Communications",
+    "country": "UAE",
+    "angle": "PR for banks and corporates in Dubai"
+  },
+  {
+    "email": "info@activedmc.com",
+    "name": "Active DMC",
+    "country": "UAE",
+    "angle": "PR and communications in Dubai"
+  },
+  {
+    "email": "info@jspr.ae",
+    "name": "JSPR",
+    "country": "UAE",
+    "angle": "PR in Dubai"
+  },
+  {
+    "email": "info@mediaonclick.me",
+    "name": "MediaOnClick",
+    "country": "UAE",
+    "angle": "PR and marketing in Dubai"
+  },
+  {
+    "email": "info@persuade.sa",
+    "name": "Persuade",
+    "country": "Saudi",
+    "angle": "PR and communications in Riyadh"
+  },
+  {
+    "email": "info@mrsmco.com",
+    "name": "MRSM",
+    "country": "Saudi",
+    "angle": "communications and PR in Jeddah and Riyadh"
+  },
+  {
+    "email": "info@emdaad.sa",
+    "name": "EMDAD",
+    "country": "Saudi",
+    "angle": "media and PR in Riyadh"
+  },
+  {
+    "email": "askSherpa@sherpacomms.com",
+    "name": "Sherpa Communications askSherpa",
+    "country": "UAE",
+    "angle": "B2B communications in Dubai"
   }
 ]

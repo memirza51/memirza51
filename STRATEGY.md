@@ -1,7 +1,7 @@
 # The Karak Brief — Monetization Strategy
 
 Binding directives for turning The Karak Brief into a profitable media product.
-Last updated: 2026-12-08 (buyer focus: PR + marketing agencies)
+Last updated: 2026-12-16 (no mass follow-ups; new desks only; Market Buzz warm)
 
 ## Buyer focus (binding)
 
@@ -111,7 +111,7 @@ Save dated copies under `outreach/standups/`. Timer: `karak-brief-daily-standup-
 | Daily 09:30 Paris | Standup report (yesterday / next / strategy) |
 | Sun | Draft Monday issue; insert booked placements |
 | Mon | Publish 7:30 AM GST; post LinkedIn teaser; send snapshots for last week’s sponsors |
-| Tue–Wed | Outreach batch (new, ramp toward 20/day) + warm follow-ups |
+| Tue–Wed | New never-emailed desks only, ≤20/day; warm replies same day; no mass follow-ups |
 | Thu | Placement intake deadline; polish + confirm Friday |
 | Fri | Invoices, pipeline CRM update, next week calendar |
 

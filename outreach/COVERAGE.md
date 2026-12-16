@@ -68,3 +68,27 @@ Pure events / pure video shops (e.g. Studio52, enso Arabia) stay lower priority 
 | HFA Consultancy Riyadh | riyadh@hfaconsultancy.com |
 | OBA PR | info@obapr.com |
 | Sherpa Communications | info@sherpacomms.com |
+
+## New-only wave (16 Dec 2026) — never emailed before
+| Agency | Email | Result |
+|---|---|---|
+| TPRA | reem@tpra.me | sent |
+| S Factor | hello@sfactorme.com | sent |
+| DASH Consultancy | hello@dash-pr.com | sent |
+| 8Ball Consulting | info@8ballconsulting.com | sent |
+| Istabraq | info@istabraqlimited.com | sent |
+| MARUM | info@marumgp.com | sent |
+| Media Vision PR | info@mv-pr.com | bounce — address not found |
+| Z Company | info@z-adv.com | sent |
+| Influential Communication | info@infcomms.com | sent |
+| Place Communications | hello@placecomms.com | sent |
+| Comma Agency | info@commapr.com | sent |
+| JCRADS & Partners | hello@jcrads.com | sent |
+| Epic Communications | info@epicdxb.com | sent |
+| Active DMC | info@activedmc.com | sent |
+| JSPR | info@jspr.ae | sent |
+| MediaOnClick | info@mediaonclick.me | sent |
+| Persuade | info@persuade.sa | sent |
+| MRSM | info@mrsmco.com | sent |
+| EMDAD | info@emdaad.sa | bounce — domain not found |
+| Sherpa Communications | askSherpa@sherpacomms.com | bounce retry after info@ failed |
