@@ -1,7 +1,7 @@
 # The Karak Brief — Monetization Strategy
 
 Binding directives for turning The Karak Brief into a profitable media product.
-Last updated: 2026-12-17 (no mass follow-ups; new desks only; CompassPoint intake day)
+Last updated: 2026-12-17 (cold outbound only; Pure owns all replies)
 
 ## Buyer focus (binding)
 
@@ -40,6 +40,7 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 - CONSTRAINT: Every paid or free placement must produce a results snapshot (opens + tracked clicks) within 48 hours of send.
 - CONSTRAINT: Editorial trust first — sponsored copy is rewritten into Karak voice; no raw press-release dumps.
 - CONSTRAINT: **Do not message Ananda Shakespeare / Shakespeare Communications** (`ananda@shakespearecomms.com`). Leave the thread alone unless Pure explicitly reopens it.
+- CONSTRAINT (Pure 17 Dec): **Cold outbound only.** Do not reply to agency / prospect replies. Flag them to Pure in chat; Pure replies himself. Agent job = new never-emailed desks (≤20/day), not inbox handling.
 
 ## Binding AVOIDS
 
@@ -64,8 +65,9 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 ## Funnel (operate this weekly)
 
 1. **Outbound** — ramp to **20 agencies / day** max (was 15; raise slowly, do not jump straight from quiet days to 20). Personalized, kit attached, Thursday deadline. **Coverage goal:** every PR / communications agency with a UAE or Saudi desk — track in `outreach/MASTER-PR-AGENCIES-UAE-SAUDI.json` + `outreach/COVERAGE.md`; check `in:sent to:` before any new pitch.  
-   - CONSTRAINT (Pure 15 Dec): **Stop mass follow-up waves.** Daily outbound = **new people / never-emailed desks only** (warm replies still get same-day handling).
-2. **Warm reply** — same day: ask for ONE client release + link for next Monday’s free Quick Sip.
+   - CONSTRAINT (Pure 15 Dec): **Stop mass follow-up waves.** Daily outbound = **new people / never-emailed desks only**.
+   - CONSTRAINT (Pure 17 Dec): **Do not handle warm replies.** Notify Pure in chat; he replies himself.
+2. **Warm reply** — Pure only. Agent flags the reply in chat (who / what they said / thread). No agent reply unless Pure explicitly asks.
 3. **Free placement runs** — polish copy, publish, send snapshot within 48h.
 4. **Close** — “Here’s your snapshot. Lock Agency Pack (4 placements / SAR 400) before founding seats close.”
 5. **Invoice** — bank transfer / PayTabs / Stripe; no start of paid inventory without payment or PO.
@@ -111,7 +113,7 @@ Save dated copies under `outreach/standups/`. Timer: `karak-brief-daily-standup-
 | Daily 09:30 Paris | Standup report (yesterday / next / strategy) |
 | Sun | Draft Monday issue; insert booked placements |
 | Mon | Publish 7:30 AM GST; post LinkedIn teaser; send snapshots for last week’s sponsors |
-| Tue–Wed | New never-emailed desks only, ≤20/day; warm replies same day; no mass follow-ups |
+| Tue–Wed | New never-emailed desks only, ≤20/day; flag any replies to Pure; no mass follow-ups |
 | Thu | Placement intake deadline; polish + confirm Friday |
 | Fri | Invoices, pipeline CRM update, next week calendar |
 
@@ -156,7 +158,8 @@ Detail + templates: `outreach/GROWTH.md` and `outreach/SOCIAL-DRAFTS.md`.
 
 1. **Do not contact Shakespeare / Ananda** (Pure stop order 12 Dec). CompassPoint booked Mon 21 Dec via Nichole.
 2. **No mass follow-ups** — outbound = new never-emailed desks only (Pure 15 Dec).
-3. Wait on Sherif (Ruder Finn) to return — WhatsApp / Teams already offered.
-4. Keep CRM current; expand master list when new UAE/Saudi PR desks are found.
-5. Paste Monday LinkedIn teaser after next publish; chase cross-promo replies.
-6. After first 3 paid packs, draft media kit v2 with raised rates (keep v1 frozen until then).
+3. **No agent replies** — flag inbound to Pure; he replies himself (Pure 17 Dec).
+4. Wait on Sherif (Ruder Finn) to return — WhatsApp / Teams already offered.
+5. Keep CRM current; expand master list when new UAE/Saudi PR desks are found.
+6. Paste Monday LinkedIn teaser after next publish; chase cross-promo replies.
+7. After first 3 paid packs, draft media kit v2 with raised rates (keep v1 frozen until then).

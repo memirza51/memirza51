@@ -6,13 +6,13 @@ Every day at **09:30 Paris time**, post this report in chat. Save a copy under `
 
 ### 1. Yesterday — what I did
 - Emails sent (count + notable)
-- Replies processed / warm moves
+- Replies flagged for Pure (do not agent-reply)
 - Placements booked or run
 - Growth / other
 
 ### 2. Today — what I will do
-- Warm follow-ups first
-- Max **20** new agency emails
+- Flag any new inbound replies to Pure — he replies himself
+- Max **20** new agency emails (cold / never-emailed only)
 - Placement intake / issue prep if relevant
 - Any Pure decisions needed today
 
