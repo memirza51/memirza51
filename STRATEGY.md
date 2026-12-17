@@ -40,7 +40,7 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 - CONSTRAINT: Every paid or free placement must produce a results snapshot (opens + tracked clicks) within 48 hours of send.
 - CONSTRAINT: Editorial trust first — sponsored copy is rewritten into Karak voice; no raw press-release dumps.
 - CONSTRAINT: **Do not message Ananda Shakespeare / Shakespeare Communications** (`ananda@shakespearecomms.com`). Leave the thread alone unless Pure explicitly reopens it.
-- CONSTRAINT (Pure 17 Dec): **Cold outbound by default.** Do **not** reply to agency / prospect mail — flag to Pure in chat; he replies himself. **Exception:** reply only when someone sends a **press release for the first time** (ack / intake that once). Agent job = new never-emailed desks (≤20/day) + that one-time PR intake.
+- CONSTRAINT (Pure 17 Dec): **Cold outbound by default.** Do **not** reply to sales / chat replies — flag those to Pure. **Exception:** if a desk never answered the cold pitch and then **randomly drops a press release**, catch them — agent replies once for intake. Agent job = new never-emailed desks (≤20/day) + catching those PR drops.
 
 ## Binding AVOIDS
 
@@ -66,8 +66,8 @@ Become the default Monday placement for Gulf PR and marketing agencies pitching 
 
 1. **Outbound** — ramp to **20 agencies / day** max (was 15; raise slowly, do not jump straight from quiet days to 20). Personalized, kit attached, Thursday deadline. **Coverage goal:** every PR / communications agency with a UAE or Saudi desk — track in `outreach/MASTER-PR-AGENCIES-UAE-SAUDI.json` + `outreach/COVERAGE.md`; check `in:sent to:` before any new pitch.  
    - CONSTRAINT (Pure 15 Dec): **Stop mass follow-up waves.** Daily outbound = **new people / never-emailed desks only**.
-   - CONSTRAINT (Pure 17 Dec): **Do not handle warm replies** except first-time press-release intake. Notify Pure in chat for everything else.
-2. **Warm / inbound** — Pure owns replies. Agent flags who / what / thread in chat. **Exception:** if it is their **first press release** to Karak, agent may reply once for intake; then Pure owns the thread.
+   - CONSTRAINT (Pure 17 Dec): Pure owns sales replies. Agent catches **unsolicited press-release drops** from desks that never answered the cold pitch.
+2. **Warm / inbound** — Pure owns sales / chat replies (agent flags who / what / thread). **Catch:** if they ignored the cold proposal and just drop a press release, agent replies once for intake, then Pure owns the thread.
 3. **Free placement runs** — polish copy, publish, send snapshot within 48h.
 4. **Close** — “Here’s your snapshot. Lock Agency Pack (4 placements / SAR 400) before founding seats close.”
 5. **Invoice** — bank transfer / PayTabs / Stripe; no start of paid inventory without payment or PO.
@@ -113,7 +113,7 @@ Save dated copies under `outreach/standups/`. Timer: `karak-brief-daily-standup-
 | Daily 09:30 Paris | Standup report (yesterday / next / strategy) |
 | Sun | Draft Monday issue; insert booked placements |
 | Mon | Publish 7:30 AM GST; post LinkedIn teaser; send snapshots for last week’s sponsors |
-| Tue–Wed | New never-emailed desks only, ≤20/day; flag replies to Pure (agent reply only on first press release); no mass follow-ups |
+| Tue–Wed | New never-emailed desks only, ≤20/day; flag sales replies to Pure; catch unsolicited PR drops; no mass follow-ups |
 | Thu | Placement intake deadline; polish + confirm Friday |
 | Fri | Invoices, pipeline CRM update, next week calendar |
 
@@ -158,7 +158,7 @@ Detail + templates: `outreach/GROWTH.md` and `outreach/SOCIAL-DRAFTS.md`.
 
 1. **Do not contact Shakespeare / Ananda** (Pure stop order 12 Dec). CompassPoint booked Mon 21 Dec via Nichole.
 2. **No mass follow-ups** — outbound = new never-emailed desks only (Pure 15 Dec).
-3. **Agent replies only on first press release** — all other inbound: flag to Pure (Pure 17 Dec).
+3. **Catch unsolicited PR drops** from cold desks that never replied to the pitch; all other inbound: flag to Pure (Pure 17 Dec).
 4. Wait on Sherif (Ruder Finn) to return — WhatsApp / Teams already offered.
 5. Keep CRM current; expand master list when new UAE/Saudi PR desks are found.
 6. Paste Monday LinkedIn teaser after next publish; chase cross-promo replies.

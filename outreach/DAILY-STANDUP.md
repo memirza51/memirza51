@@ -6,12 +6,12 @@ Every day at **09:30 Paris time**, post this report in chat. Save a copy under `
 
 ### 1. Yesterday — what I did
 - Emails sent (count + notable)
-- Replies flagged for Pure; agent reply only if first press release
+- Sales replies flagged for Pure; catch unsolicited PR drops from cold desks
 - Placements booked or run
 - Growth / other
 
 ### 2. Today — what I will do
-- Flag inbound to Pure; reply only if someone sends a press release for the first time
+- Flag sales replies to Pure; catch desks that ignored the pitch and dropped a press release
 - Max **20** new agency emails (cold / never-emailed only)
 - Placement intake / issue prep if relevant
 - Any Pure decisions needed today
