@@ -708,5 +708,105 @@
     "name": "Sherpa Communications askSherpa",
     "email": "askSherpa@sherpacomms.com",
     "country": "UAE"
+  },
+  {
+    "name": "Acorn Strategy",
+    "email": "hello@acornstrategy.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "TAGG",
+    "email": "hello@taggagency.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Reborn Consultancy",
+    "email": "hello@rebornconsultancy.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Flint Culture",
+    "email": "info@flint-culture.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "LinkUp Communications",
+    "email": "info@linkup.com.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "SYAQ",
+    "email": "info@syaq.net",
+    "country": "Saudi"
+  },
+  {
+    "name": "Smart Media",
+    "email": "info@smartmedia.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "Madarat PR",
+    "email": "info@madaratpr.com.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "MAIA",
+    "email": "hello@themaiacollection.me",
+    "country": "UAE"
+  },
+  {
+    "name": "Stephen PR",
+    "email": "info@stephenpr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "ESA Public Relations",
+    "email": "info@esa-pr.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Alt+Shift",
+    "email": "shereen.saif@altshiftme.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Brand Atelier",
+    "email": "info@ba-brandatelier.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Nunchi PR",
+    "email": "hello@nunchipr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Metahive",
+    "email": "hello@metahive.ae",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Not So Subtle",
+    "email": "info@notsosubtle.co",
+    "country": "UAE"
+  },
+  {
+    "name": "Pros & Cons",
+    "email": "info@prosncons.co",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Encore",
+    "email": "info@encore-mena.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Origins Media",
+    "email": "daniel@originsmedia.co",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Artcom",
+    "email": "info@artcom.sa",
+    "country": "Saudi"
   }
 ]

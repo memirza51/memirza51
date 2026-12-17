@@ -1,7 +1,7 @@
 # The Karak Brief — Monetization Strategy
 
 Binding directives for turning The Karak Brief into a profitable media product.
-Last updated: 2026-12-16 (no mass follow-ups; new desks only; Market Buzz warm)
+Last updated: 2026-12-17 (no mass follow-ups; new desks only; CompassPoint intake day)
 
 ## Buyer focus (binding)
 

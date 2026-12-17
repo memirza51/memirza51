@@ -92,3 +92,27 @@ Pure events / pure video shops (e.g. Studio52, enso Arabia) stay lower priority 
 | MRSM | info@mrsmco.com | sent |
 | EMDAD | info@emdaad.sa | bounce — domain not found |
 | Sherpa Communications | askSherpa@sherpacomms.com | bounce retry after info@ failed |
+
+## New-only wave (17 Dec 2026) — never emailed before
+| Agency | Email | Result |
+|---|---|---|
+| Acorn Strategy | hello@acornstrategy.com | sent |
+| TAGG | hello@taggagency.com | bounce — address not found |
+| Reborn Consultancy | hello@rebornconsultancy.com | sent |
+| Flint Culture | info@flint-culture.com | sent |
+| LinkUp Communications | info@linkup.com.sa | sent |
+| SYAQ | info@syaq.net | sent |
+| Smart Media | info@smartmedia.sa | sent |
+| Madarat PR | info@madaratpr.com.sa | sent |
+| MAIA | hello@themaiacollection.me | sent |
+| Stephen PR | info@stephenpr.com | sent |
+| ESA Public Relations | info@esa-pr.ae | sent |
+| Alt+Shift | shereen.saif@altshiftme.com | sent |
+| Brand Atelier | info@ba-brandatelier.com | sent |
+| Nunchi PR | hello@nunchipr.com | sent |
+| Metahive | hello@metahive.ae | sent |
+| Not So Subtle | info@notsosubtle.co | sent |
+| Pros & Cons | info@prosncons.co | sent |
+| Encore | info@encore-mena.com | sent |
+| Origins Media | daniel@originsmedia.co | sent |
+| Artcom | info@artcom.sa | sent |
