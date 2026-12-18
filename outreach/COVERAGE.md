@@ -1,0 +1,143 @@
+# UAE + Saudi PR agency coverage
+
+Goal: every PR / communications agency with a UAE or Saudi desk gets a Karak Brief Founding Partner pitch (original media kit).
+
+## Sources used
+- Campaign ME PR & Events Guide contacts
+- Ijaz Saudi corporate-comms agency directory
+- PRovoke / Campaign ME 2024 Middle East agency lists
+- Prior Karak Brief Gmail sent history (`subject:"Free PR placements"`)
+
+## Operating rules
+- Daily outbound ramp toward **20** new agency emails/day (not another 100+ blast day).
+- **Pure 15 Dec:** stop mass follow-up waves — outbound = never-emailed desks only (`outreach/NEW-TARGETS.json` + Gmail `in:sent to:` check).
+- Never regenerate the media kit — use `outreach/The_Karak_Brief_Media_Kit.pdf` only.
+- Master roster: `outreach/MASTER-PR-AGENCIES-UAE-SAUDI.json` (~120 named desks).
+- ~180+ Free PR placement emails already in Sent across the campaign.
+
+## Gap-close wave (9 Dec 2026) — newly covered
+| Agency | Email |
+|---|---|
+| APCO | info@apcoworldwide.com |
+| House of Comms | talk@houseofcomms.com |
+| Orient Planet Group | business@orientplanet.com |
+| Kekst CNC Dubai | dubai@kekstcnc.com |
+| Kekst CNC Riyadh | Riyadh@kekstcnc.com |
+| Hill+Knowlton MENAT | MENAT@hkstrategies.com |
+| Sticky Ginger | hello@stickyginger.com |
+| Current Global MENAT | hello@currentglobal.com |
+| Burson | info@bursonglobal.com |
+| FTI Consulting | middleeast@fticonsulting.com |
+| Brunswick Group Riyadh | riyadh@brunswickgroup.com |
+| Rootz Communication | info@adsrootz.com |
+| Gambit | Jamal@gambit.ae |
+| Yugen PR | pr@yugenpr.me |
+| Leidar | Andreas.keller@leidar.com |
+| Aurora Advertising | contact@auroraadvertising.ae |
+| MVM | hello@mvm-co.com |
+| Absolute CG | info@absolutecg.net |
+| Those Guys | monbelle@thoseguys.ae |
+
+## Already covered (examples — not exhaustive)
+Networks & majors already in Sent before this wave: ASDA'A BCW, SEC Newgate, Cicero & Bernay, Memac Ogilvy, Edelman UAE, Four Communications, Instinctif, Action Global (UAE+KSA), MSL, Brazen MENA, TRACCS, The Boutique PR, Weber Shandwick, Ruder Finn Atteline, Hanover, Golin, Brunswick UAE, HFA, Quill, Seven Media, W7, Jummar, Legends, TishTash, Katch, The Qode, and the bulk of the Campaign Guide boutique list from earlier batches.
+
+## How we keep “every agency” covered
+1. Add any new UAE/Saudi PR desk to `MASTER-PR-AGENCIES-UAE-SAUDI.json`.
+2. Check `in:sent to:<email>` before sending.
+3. Send at ≤20 new/day with original kit.
+4. Log in `CRM.csv` + SENT-LOG.
+
+Pure events / pure video shops (e.g. Studio52, enso Arabia) stay lower priority unless they also sell PR retainers.
+
+| Action Global Press | Press@actionprgroup.com |
+| Massive Media (Mariam) | mariam@massivemediame.com |
+
+## New-only wave (15 Dec 2026) — never emailed before
+| Agency | Email |
+|---|---|
+| Edelman Saudi | riyadh@edelman.com |
+| Teneo | info@teneo.com |
+| Buzway | info@buzway.com |
+| Sandstone Media | info@sandstonemedia.com |
+| The Market Buzz | mbi@themarketbuzz.net |
+| New Perspective Media | marketing@newperspectivemedia.com |
+| Viola | marketing@viola.ae |
+| Social Shop Dubai | annie@socialshopdubai.ae |
+| Markettiers | cheryl.king@markettiers.com |
+| SOCIALEYEZ (hello@) | hello@socialeyez.com |
+| HFA Consultancy Riyadh | riyadh@hfaconsultancy.com |
+| OBA PR | info@obapr.com |
+| Sherpa Communications | info@sherpacomms.com |
+
+## New-only wave (16 Dec 2026) — never emailed before
+| Agency | Email | Result |
+|---|---|---|
+| TPRA | reem@tpra.me | sent |
+| S Factor | hello@sfactorme.com | sent |
+| DASH Consultancy | hello@dash-pr.com | sent |
+| 8Ball Consulting | info@8ballconsulting.com | sent |
+| Istabraq | info@istabraqlimited.com | sent |
+| MARUM | info@marumgp.com | sent |
+| Media Vision PR | info@mv-pr.com | bounce — address not found |
+| Z Company | info@z-adv.com | sent |
+| Influential Communication | info@infcomms.com | sent |
+| Place Communications | hello@placecomms.com | sent |
+| Comma Agency | info@commapr.com | sent |
+| JCRADS & Partners | hello@jcrads.com | sent |
+| Epic Communications | info@epicdxb.com | sent |
+| Active DMC | info@activedmc.com | sent |
+| JSPR | info@jspr.ae | sent |
+| MediaOnClick | info@mediaonclick.me | sent |
+| Persuade | info@persuade.sa | sent |
+| MRSM | info@mrsmco.com | sent |
+| EMDAD | info@emdaad.sa | bounce — domain not found |
+| Sherpa Communications | askSherpa@sherpacomms.com | bounce retry after info@ failed |
+
+## New-only wave (17 Dec 2026) — never emailed before
+| Agency | Email | Result |
+|---|---|---|
+| Acorn Strategy | hello@acornstrategy.com | sent |
+| TAGG | hello@taggagency.com | bounce — address not found |
+| Reborn Consultancy | hello@rebornconsultancy.com | sent |
+| Flint Culture | info@flint-culture.com | sent |
+| LinkUp Communications | info@linkup.com.sa | sent |
+| SYAQ | info@syaq.net | sent |
+| Smart Media | info@smartmedia.sa | sent |
+| Madarat PR | info@madaratpr.com.sa | sent |
+| MAIA | hello@themaiacollection.me | sent |
+| Stephen PR | info@stephenpr.com | sent |
+| ESA Public Relations | info@esa-pr.ae | sent |
+| Alt+Shift | shereen.saif@altshiftme.com | sent |
+| Brand Atelier | info@ba-brandatelier.com | sent |
+| Nunchi PR | hello@nunchipr.com | sent |
+| Metahive | hello@metahive.ae | sent |
+| Not So Subtle | info@notsosubtle.co | sent |
+| Pros & Cons | info@prosncons.co | sent |
+| Encore | info@encore-mena.com | sent |
+| Origins Media | daniel@originsmedia.co | sent |
+| Artcom | info@artcom.sa | sent |
+| Massive Media media@ | media@massivemedia.me | sent (17 Dec PM) |
+
+## New-only wave (18 Dec 2026) — never emailed before
+| Agency | Email | Result |
+|---|---|---|
+| Tafaul | info@tafaul.sa | sent |
+| Nawa PR | info@nawapr.sa | sent |
+| Takkah | info@takkah.sa | sent |
+| Maanna | hello@maannacomms.com | sent |
+| JWC | info@jwc.sa | sent |
+| The Jazzy Compass | hello@thejazzycompass.ae | sent |
+| Savoir Arabia | info@savoirarabia.com | sent |
+| Manda Media | alir.alsukour@ → mohammed@manda-media.com | alir blocked; mohammed@ sent |
+| Kaizzen | enquiry@kaizzencomm.com | sent |
+| Foaj | info@foaj.sa | sent |
+| Ability | info@abilitycomms.com | sent |
+| Narratives PR | info@yournarratives.com | sent |
+| OAK The Agency | team@oaktheagency.com | sent |
+| DNA | info@dna.net.sa | sent |
+| Northouse | hello@northouse.sa; urgent@northouse.sa | bounce — both access denied |
+| Boysenberry | info@brcorp.sa | sent |
+| DUNE Communications | contact@dunecomms.com | sent |
+| W Communications GCC | hello@wcommunications.ae | sent |
+| PRM Tourism | hello@prmtourism.com | sent |
+| Results Advertising | admin@resultsadvertising.com.sa | sent |
