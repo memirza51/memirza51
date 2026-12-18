@@ -116,3 +116,28 @@ Pure events / pure video shops (e.g. Studio52, enso Arabia) stay lower priority 
 | Encore | info@encore-mena.com | sent |
 | Origins Media | daniel@originsmedia.co | sent |
 | Artcom | info@artcom.sa | sent |
+| Massive Media media@ | media@massivemedia.me | sent (17 Dec PM) |
+
+## New-only wave (18 Dec 2026) — never emailed before
+| Agency | Email | Result |
+|---|---|---|
+| Tafaul | info@tafaul.sa | sent |
+| Nawa PR | info@nawapr.sa | sent |
+| Takkah | info@takkah.sa | sent |
+| Maanna | hello@maannacomms.com | sent |
+| JWC | info@jwc.sa | sent |
+| The Jazzy Compass | hello@thejazzycompass.ae | sent |
+| Savoir Arabia | info@savoirarabia.com | sent |
+| Manda Media | alir.alsukour@ → mohammed@manda-media.com | alir blocked; mohammed@ sent |
+| Kaizzen | enquiry@kaizzencomm.com | sent |
+| Foaj | info@foaj.sa | sent |
+| Ability | info@abilitycomms.com | sent |
+| Narratives PR | info@yournarratives.com | sent |
+| OAK The Agency | team@oaktheagency.com | sent |
+| DNA | info@dna.net.sa | sent |
+| Northouse | hello@northouse.sa; urgent@northouse.sa | bounce — both access denied |
+| Boysenberry | info@brcorp.sa | sent |
+| DUNE Communications | contact@dunecomms.com | sent |
+| W Communications GCC | hello@wcommunications.ae | sent |
+| PRM Tourism | hello@prmtourism.com | sent |
+| Results Advertising | admin@resultsadvertising.com.sa | sent |

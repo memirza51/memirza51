@@ -1,142 +1,156 @@
 [
   {
-    "email": "hello@acornstrategy.com",
-    "name": "Acorn Strategy",
-    "country": "UAE/Saudi",
-    "angle": "marketing and PR across Abu Dhabi, Dubai and Riyadh",
+    "email": "info@tafaul.sa",
+    "name": "Tafaul",
+    "country": "Saudi",
+    "angle": "Saudi PR and communications",
     "result": "sent"
   },
   {
-    "email": "hello@taggagency.com",
-    "name": "TAGG",
+    "email": "info@nawapr.sa",
+    "name": "Nawa PR",
+    "country": "Saudi",
+    "angle": "Saudi public relations",
+    "result": "sent"
+  },
+  {
+    "email": "info@takkah.sa",
+    "name": "Takkah",
+    "country": "Saudi",
+    "angle": "Saudi communications",
+    "result": "sent"
+  },
+  {
+    "email": "hello@maannacomms.com",
+    "name": "Maanna",
+    "country": "UAE/Saudi",
+    "angle": "Gulf communications",
+    "result": "sent"
+  },
+  {
+    "email": "info@jwc.sa",
+    "name": "JWC",
+    "country": "Saudi",
+    "angle": "Saudi communications",
+    "result": "sent"
+  },
+  {
+    "email": "hello@thejazzycompass.ae",
+    "name": "The Jazzy Compass",
     "country": "UAE",
-    "angle": "Dubai fitness and wellness PR",
+    "angle": "Dubai communications",
+    "result": "sent"
+  },
+  {
+    "email": "info@savoirarabia.com",
+    "name": "Savoir Arabia",
+    "country": "UAE/Saudi",
+    "angle": "luxury PR Dubai and Riyadh",
+    "result": "sent"
+  },
+  {
+    "email": "alir.alsukour@manda-media.com",
+    "name": "Manda Media",
+    "country": "UAE/Saudi",
+    "angle": "Gulf PR and media",
     "result": "bounce"
   },
   {
-    "email": "hello@rebornconsultancy.com",
-    "name": "Reborn Consultancy",
-    "country": "UAE",
-    "angle": "Dubai luxury PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@flint-culture.com",
-    "name": "Flint Culture",
+    "email": "mohammed@manda-media.com",
+    "name": "Manda Media",
     "country": "UAE/Saudi",
-    "angle": "communications across Dubai, Abu Dhabi and Riyadh",
+    "angle": "bounce retry — published alternate",
     "result": "sent"
   },
   {
-    "email": "info@linkup.com.sa",
-    "name": "LinkUp Communications",
-    "country": "Saudi",
-    "angle": "Saudi marketing agency in Jeddah and Riyadh",
-    "result": "sent"
-  },
-  {
-    "email": "info@syaq.net",
-    "name": "SYAQ",
-    "country": "Saudi",
-    "angle": "Saudi strategic communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@smartmedia.sa",
-    "name": "Smart Media",
-    "country": "Saudi",
-    "angle": "Riyadh corporate communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@madaratpr.com.sa",
-    "name": "Madarat PR",
-    "country": "Saudi",
-    "angle": "Riyadh PR and corporate communications",
-    "result": "sent"
-  },
-  {
-    "email": "hello@themaiacollection.me",
-    "name": "MAIA",
+    "email": "enquiry@kaizzencomm.com",
+    "name": "Kaizzen",
     "country": "UAE",
-    "angle": "Dubai luxury hospitality PR",
+    "angle": "UAE communications",
     "result": "sent"
   },
   {
-    "email": "info@stephenpr.com",
-    "name": "Stephen PR",
-    "country": "UAE",
-    "angle": "Dubai PR",
+    "email": "info@foaj.sa",
+    "name": "Foaj",
+    "country": "Saudi",
+    "angle": "Riyadh communications group",
     "result": "sent"
   },
   {
-    "email": "info@esa-pr.ae",
-    "name": "ESA Public Relations",
-    "country": "UAE",
-    "angle": "Dubai strategic PR",
+    "email": "info@abilitycomms.com",
+    "name": "Ability",
+    "country": "Saudi",
+    "angle": "Riyadh integrated advertising and PR",
     "result": "sent"
   },
   {
-    "email": "shereen.saif@altshiftme.com",
-    "name": "Alt+Shift",
+    "email": "info@yournarratives.com",
+    "name": "Narratives PR",
     "country": "UAE",
     "angle": "Dubai boutique PR",
     "result": "sent"
   },
   {
-    "email": "info@ba-brandatelier.com",
-    "name": "Brand Atelier",
-    "country": "Saudi",
-    "angle": "Saudi luxury PR",
-    "result": "sent"
-  },
-  {
-    "email": "hello@nunchipr.com",
-    "name": "Nunchi PR",
+    "email": "team@oaktheagency.com",
+    "name": "OAK The Agency",
     "country": "UAE",
-    "angle": "Dubai luxury PR",
+    "angle": "Dubai fashion and beauty PR",
     "result": "sent"
   },
   {
-    "email": "hello@metahive.ae",
-    "name": "Metahive",
-    "country": "UAE/Saudi",
-    "angle": "Dubai and Riyadh PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@notsosubtle.co",
-    "name": "Not So Subtle",
-    "country": "UAE",
-    "angle": "Dubai communications agency",
-    "result": "sent"
-  },
-  {
-    "email": "info@prosncons.co",
-    "name": "Pros & Cons",
-    "country": "UAE/Saudi",
-    "angle": "GCC marketing and PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@encore-mena.com",
-    "name": "Encore",
-    "country": "UAE/Saudi",
-    "angle": "Dubai PR and media for UAE and Saudi",
-    "result": "sent"
-  },
-  {
-    "email": "daniel@originsmedia.co",
-    "name": "Origins Media",
-    "country": "UAE/Saudi",
-    "angle": "Dubai marketing and PR with a Riyadh office",
-    "result": "sent"
-  },
-  {
-    "email": "info@artcom.sa",
-    "name": "Artcom",
+    "email": "info@dna.net.sa",
+    "name": "DNA",
     "country": "Saudi",
-    "angle": "Riyadh marketing and PR",
+    "angle": "Jeddah PR and media",
+    "result": "sent"
+  },
+  {
+    "email": "hello@northouse.sa",
+    "name": "Northouse",
+    "country": "Saudi",
+    "angle": "Riyadh strategic communications",
+    "result": "bounce"
+  },
+  {
+    "email": "urgent@northouse.sa",
+    "name": "Northouse",
+    "country": "Saudi",
+    "angle": "bounce retry — published alternate",
+    "result": "bounce"
+  },
+  {
+    "email": "info@brcorp.sa",
+    "name": "Boysenberry",
+    "country": "Saudi/UAE",
+    "angle": "strategic communications advisory",
+    "result": "sent"
+  },
+  {
+    "email": "contact@dunecomms.com",
+    "name": "DUNE Communications",
+    "country": "Saudi/GCC",
+    "angle": "integrated PR and financial/IR",
+    "result": "sent"
+  },
+  {
+    "email": "hello@wcommunications.ae",
+    "name": "W Communications GCC",
+    "country": "UAE/Saudi",
+    "angle": "GCC PR hub",
+    "result": "sent"
+  },
+  {
+    "email": "hello@prmtourism.com",
+    "name": "PRM Tourism",
+    "country": "UAE/Saudi",
+    "angle": "tourism PR Dubai and Riyadh",
+    "result": "sent"
+  },
+  {
+    "email": "admin@resultsadvertising.com.sa",
+    "name": "Results Advertising",
+    "country": "Saudi",
+    "angle": "Jeddah and Riyadh marketing and communications",
     "result": "sent"
   }
 ]

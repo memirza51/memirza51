@@ -808,5 +808,110 @@
     "name": "Artcom",
     "email": "info@artcom.sa",
     "country": "Saudi"
+  },
+  {
+    "name": "Massive Media media@",
+    "email": "media@massivemedia.me",
+    "country": "UAE"
+  },
+  {
+    "name": "Tafaul",
+    "email": "info@tafaul.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "Nawa PR",
+    "email": "info@nawapr.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "Takkah",
+    "email": "info@takkah.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "Maanna",
+    "email": "hello@maannacomms.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "JWC",
+    "email": "info@jwc.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "The Jazzy Compass",
+    "email": "hello@thejazzycompass.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Savoir Arabia",
+    "email": "info@savoirarabia.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Manda Media",
+    "email": "mohammed@manda-media.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Kaizzen",
+    "email": "enquiry@kaizzencomm.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Foaj",
+    "email": "info@foaj.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "Ability",
+    "email": "info@abilitycomms.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Narratives PR",
+    "email": "info@yournarratives.com",
+    "country": "UAE"
+  },
+  {
+    "name": "OAK The Agency",
+    "email": "team@oaktheagency.com",
+    "country": "UAE"
+  },
+  {
+    "name": "DNA",
+    "email": "info@dna.net.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "Northouse",
+    "email": "urgent@northouse.sa",
+    "country": "Saudi"
+  },
+  {
+    "name": "Boysenberry",
+    "email": "info@brcorp.sa",
+    "country": "Saudi/UAE"
+  },
+  {
+    "name": "DUNE Communications",
+    "email": "contact@dunecomms.com",
+    "country": "Saudi/GCC"
+  },
+  {
+    "name": "W Communications GCC",
+    "email": "hello@wcommunications.ae",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "PRM Tourism",
+    "email": "hello@prmtourism.com",
+    "country": "UAE/Saudi"
+  },
+  {
+    "name": "Results Advertising",
+    "email": "admin@resultsadvertising.com.sa",
+    "country": "Saudi"
   }
 ]
