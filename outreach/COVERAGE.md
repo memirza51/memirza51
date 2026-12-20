@@ -141,3 +141,29 @@ Pure events / pure video shops (e.g. Studio52, enso Arabia) stay lower priority 
 | W Communications GCC | hello@wcommunications.ae | sent |
 | PRM Tourism | hello@prmtourism.com | sent |
 | Results Advertising | admin@resultsadvertising.com.sa | sent |
+
+## New-only wave (20 Dec 2026) — never emailed before
+Pure asked to keep going on Sunday. 20 attempts, original kit. One immediate block.
+
+| Agency | Email | Result |
+|---|---|---|
+| Ora | newbusiness@oracoms.com | sent |
+| Mass Communication | Hello@masswedo.com | sent |
+| King & Co PR | Cheryl@kingandcopr.com | sent |
+| Publsh | hello@publshme.com | sent |
+| North Seventy Five | Lisa.Welsh@NorthSeventyFive.com | sent |
+| Watermelon Communications | info@watermelonme.com | sent |
+| EK Laboratory | info@eklaboratory.com | sent |
+| AMC | enquiry@amcuae.com | sent |
+| Ad&M | media@adandmgroup.com | sent |
+| DGA Albright Stonebridge | riyadh@dgagroup.com | bounce — access denied. Published alternate: dubai@ |
+| TrailRunner | seth.hand@trailrunnerint.com | sent |
+| Redhill MEA | Liya.Verghese@redhillpr.com | sent |
+| Houbara Communications | wearehoubara@ | bounce retry after 7 Dec info@ blocked |
+| Yomn | yhejazi@yomn.sa | sent |
+| Touch | info@touch.com.sa | sent |
+| NikNak PR | info@niknakpr.com | sent |
+| Catalyst Concepts | Hello@catalyst-concepts.com | sent |
+| MADAZI | info@madazipr.com | sent |
+| Laft | Info@laft.com.sa | sent |
+| Sandpiper | contact@sandpipercomms.com | sent |
