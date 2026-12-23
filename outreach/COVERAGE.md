@@ -166,4 +166,30 @@ Pure asked to keep going on Sunday. 20 attempts, original kit. One immediate blo
 | Catalyst Concepts | Hello@catalyst-concepts.com | sent |
 | MADAZI | info@madazipr.com | sent |
 | Laft | Info@laft.com.sa | sent |
-| Sandpiper | contact@sandpipercomms.com | sent |
+| Sandpiper | contact@sandpipercomms.com | sent, then blocked 21 Dec |
+
+## New-only wave (23 Dec 2026) — never emailed before
+Weekday wave after the Mon–Tue gap. 20 attempts, original kit. Two were bounce retries for desks that never received the pitch.
+
+| Agency | Email | Result |
+|---|---|---|
+| DGA Albright Stonebridge Dubai | dubai@dgagroup.com | bounce retry after riyadh@ blocked |
+| Sandpiper Dubai | Bahjat.homsi@ | bounce retry after contact@ blocked |
+| Alef International | info@alefinternational.com | sent |
+| The Comms Club | maryanne@ | sent |
+| Wallis | info@wallispr.com | sent |
+| Medialogy Group | contact@ | sent |
+| Djembe Consultants | enquiry@ | sent |
+| SADU | info@sadu.me | sent |
+| TCApr | pr@ | sent |
+| CosmoComms PR | pranjali@ | sent |
+| MEMO Communications | hello@ | sent |
+| Mojo | hello@ | sent |
+| One | info@ | sent |
+| Insprago | hello@ | sent |
+| March | info@ | sent |
+| Moonbox | hello@ | sent |
+| Catch Communications | info@ | sent |
+| Media Mavericks | hello@ | sent |
+| Irash | hello@ | sent |
+| The Buzz People | hello@ | sent |
