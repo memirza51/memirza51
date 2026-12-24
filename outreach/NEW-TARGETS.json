@@ -1,149 +1,142 @@
 [
   {
-    "email": "newbusiness@oracoms.com",
-    "name": "Ora",
-    "country": "Saudi",
-    "angle": "Riyadh reputation and corporate communications",
-    "result": "sent"
-  },
-  {
-    "email": "Hello@masswedo.com",
-    "name": "Mass Communication",
-    "country": "Saudi",
-    "angle": "Riyadh strategic communications",
-    "result": "sent"
-  },
-  {
-    "email": "Cheryl@kingandcopr.com",
-    "name": "King & Co PR",
+    "email": "dubai@dgagroup.com",
+    "name": "DGA Albright Stonebridge",
     "country": "UAE",
-    "angle": "Dubai tech and fintech PR",
+    "angle": "bounce retry — Dubai office page publishes this inbox",
     "result": "sent"
   },
   {
-    "email": "hello@publshme.com",
-    "name": "Publsh",
+    "email": "Bahjat.homsi@sandpipercomms.com",
+    "name": "Sandpiper",
+    "country": "UAE",
+    "angle": "bounce retry — UAE ICV register publishes the Dubai contact",
+    "result": "sent"
+  },
+  {
+    "email": "info@alefinternational.com",
+    "name": "Alef International",
+    "country": "Saudi",
+    "angle": "Riyadh communications for government and private brands",
+    "result": "sent"
+  },
+  {
+    "email": "maryanne@thecommsclubdxb.com",
+    "name": "The Comms Club",
+    "country": "UAE",
+    "angle": "Dubai communications covering the GCC",
+    "result": "sent"
+  },
+  {
+    "email": "info@wallispr.com",
+    "name": "Wallis",
     "country": "UAE",
     "angle": "Dubai PR and communications",
     "result": "sent"
   },
   {
-    "email": "Lisa.Welsh@NorthSeventyFive.com",
-    "name": "North Seventy Five",
-    "country": "UAE/Saudi",
-    "angle": "UAE and Saudi strategic communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@watermelonme.com",
-    "name": "Watermelon Communications",
-    "country": "UAE",
-    "angle": "Dubai strategic communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@eklaboratory.com",
-    "name": "EK Laboratory",
-    "country": "UAE/Saudi",
-    "angle": "Dubai and Riyadh luxury PR",
-    "result": "sent"
-  },
-  {
-    "email": "enquiry@amcuae.com",
-    "name": "AMC",
-    "country": "UAE/Saudi",
-    "angle": "PR and events across Dubai, Riyadh and Jeddah",
-    "result": "sent"
-  },
-  {
-    "email": "media@adandmgroup.com",
-    "name": "Ad&M",
-    "country": "UAE",
-    "angle": "Dubai agency with a PR practice",
-    "result": "sent"
-  },
-  {
-    "email": "riyadh@dgagroup.com",
-    "name": "DGA Albright Stonebridge",
-    "country": "Saudi/UAE",
-    "angle": "Riyadh and Dubai strategic communications",
-    "result": "bounce"
-  },
-  {
-    "email": "dubai@dgagroup.com",
-    "name": "DGA Albright Stonebridge",
-    "country": "UAE",
-    "angle": "published alternate after riyadh@ blocked — not sent 20 Dec",
-    "result": "pending"
-  },
-  {
-    "email": "seth.hand@trailrunnerint.com",
-    "name": "TrailRunner",
-    "country": "UAE",
-    "angle": "Abu Dhabi and Dubai financial communications",
-    "result": "sent"
-  },
-  {
-    "email": "Liya.Verghese@redhillpr.com",
-    "name": "Redhill MEA",
-    "country": "UAE",
-    "angle": "Dubai communications",
-    "result": "sent"
-  },
-  {
-    "email": "wearehoubara@houbaracomms.com",
-    "name": "Houbara Communications",
-    "country": "UAE",
-    "angle": "bounce retry — published inbox after info@ blocked",
-    "result": "sent"
-  },
-  {
-    "email": "yhejazi@yomn.sa",
-    "name": "Yomn",
+    "email": "contact@medialogygroup.com",
+    "name": "Medialogy Group",
     "country": "Saudi",
-    "angle": "Saudi communications and public-sector campaigns",
+    "angle": "Jeddah communications",
     "result": "sent"
   },
   {
-    "email": "info@touch.com.sa",
-    "name": "Touch",
-    "country": "Saudi",
-    "angle": "Riyadh communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@niknakpr.com",
-    "name": "NikNak PR",
+    "email": "enquiry@djembeconsultants.com",
+    "name": "Djembe Consultants",
     "country": "UAE",
-    "angle": "regional PR",
+    "angle": "Middle East and Africa communications",
     "result": "sent"
   },
   {
-    "email": "Hello@catalyst-concepts.com",
-    "name": "Catalyst Concepts",
+    "email": "info@sadu.me",
+    "name": "SADU",
+    "country": "UAE",
+    "angle": "Dubai PR and media",
+    "result": "sent"
+  },
+  {
+    "email": "pr@tcapr.ae",
+    "name": "TCApr",
+    "country": "UAE/Saudi",
+    "angle": "Dubai PR with Riyadh coverage",
+    "result": "sent"
+  },
+  {
+    "email": "pranjali@cosmocommspr.com",
+    "name": "CosmoComms PR",
     "country": "UAE",
     "angle": "Dubai PR",
     "result": "sent"
   },
   {
-    "email": "info@madazipr.com",
-    "name": "MADAZI",
-    "country": "UAE/Saudi",
-    "angle": "Dubai and Riyadh communications",
-    "result": "sent"
-  },
-  {
-    "email": "Info@laft.com.sa",
-    "name": "Laft",
-    "country": "Saudi",
-    "angle": "Saudi public relations",
-    "result": "sent"
-  },
-  {
-    "email": "contact@sandpipercomms.com",
-    "name": "Sandpiper",
+    "email": "hello@memocomms.com",
+    "name": "MEMO Communications",
     "country": "UAE",
-    "angle": "Dubai communications and public affairs",
+    "angle": "UAE B2B and consumer PR",
+    "result": "sent"
+  },
+  {
+    "email": "hello@mojo.global",
+    "name": "Mojo",
+    "country": "UAE/Saudi",
+    "angle": "Dubai and Riyadh brand and reputation communications",
+    "result": "sent"
+  },
+  {
+    "email": "info@one1.sa",
+    "name": "One",
+    "country": "Saudi",
+    "angle": "Riyadh communications group",
+    "result": "sent"
+  },
+  {
+    "email": "hello@insprago.com",
+    "name": "Insprago",
+    "country": "UAE",
+    "angle": "Dubai PR and media",
+    "result": "sent"
+  },
+  {
+    "email": "info@march.com.sa",
+    "name": "March",
+    "country": "Saudi",
+    "angle": "Riyadh reputation and communications",
+    "result": "sent"
+  },
+  {
+    "email": "hello@moonbox.ae",
+    "name": "Moonbox",
+    "country": "UAE",
+    "angle": "Dubai PR",
+    "result": "sent"
+  },
+  {
+    "email": "info@catchcomms.com",
+    "name": "Catch Communications",
+    "country": "UAE",
+    "angle": "Dubai corporate and technology PR",
+    "result": "sent"
+  },
+  {
+    "email": "hello@mediamavericks.ae",
+    "name": "Media Mavericks",
+    "country": "UAE",
+    "angle": "Dubai PR and media",
+    "result": "sent"
+  },
+  {
+    "email": "hello@irash.ae",
+    "name": "Irash",
+    "country": "UAE",
+    "angle": "Dubai digital PR and reputation",
+    "result": "sent"
+  },
+  {
+    "email": "hello@thebuzzpeople.com",
+    "name": "The Buzz People",
+    "country": "UAE",
+    "angle": "Dubai PR and communications",
     "result": "sent"
   }
 ]
