@@ -193,3 +193,31 @@ Weekday wave after the Mon–Tue gap. 20 attempts, original kit. Two were bounce
 | Media Mavericks | hello@ | sent |
 | Irash | hello@ | sent |
 | The Buzz People | hello@ | sent |
+
+## New-only wave (24 Dec 2026) — never emailed before
+Weekday wave. 20 attempts, original kit (7,626-byte PDF checked on The Romans and PNG sends). No bounce retry: JBH blocked and publishes no alternate inbox.
+
+| Agency | Email | Result |
+|---|---|---|
+| The Romans | DXB@ | sent |
+| agent créatif | info@ | sent |
+| Bacchus | hello@ | sent |
+| DDA | contactdda@ | sent |
+| Global Advisors | executiveoffice@ | sent |
+| TeamOne | welcome@ | sent |
+| Mumkin | admin@ | sent |
+| ADCOUNCIL | info@ | sent |
+| Walther Kranz | info@ | sent |
+| Blackspire Partners | contact@ | sent |
+| Columna | hello@ | sent |
+| Hewar Group | info@ | sent |
+| Bannerton | Info@ | sent |
+| Aspectus Middle East | middleeast@ | sent |
+| Sanguine Communications | connect@ | sent |
+| 3rd Floor | info@ | sent |
+| Nadd AlShiba | info@ | sent |
+| Global Communications Agency | info@ | sent |
+| JBH Public Relations | info@ | blocked — no published alternate |
+| PNG Saudi Arabia | info@ | sent |
+
+Held for a later day, not sent: The PR Code `info@` (published, never mailed).
