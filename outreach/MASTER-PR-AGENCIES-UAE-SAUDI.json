@@ -920,7 +920,7 @@
     "country": "UAE"
   },
   {
-    "name": "agent créatif",
+    "name": "agent cr\u00e9atif",
     "email": "info@agent-creatif.com",
     "country": "UAE"
   },
@@ -1017,6 +1017,101 @@
   {
     "name": "The PR Code",
     "email": "info@theprcode.com",
+    "country": "UAE"
+  },
+  {
+    "name": "HumYnd",
+    "email": "hello@humynd.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Valkyrie",
+    "email": "info@valkyrie.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Hashta Media",
+    "email": "info@hashta-media.com",
+    "country": "UAE"
+  },
+  {
+    "name": "PrimaKSA",
+    "email": "pr@primaksa.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "LOUD",
+    "email": "info@weareloud.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "BrandStory",
+    "email": "info@brandstory.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Blitz PR",
+    "email": "connect@blitzcomms.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "Oasis Dune",
+    "email": "Business@oasisdune.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Imago",
+    "email": "info@imagoprc.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Launch",
+    "email": "info@wearelaunch.agency",
+    "country": "UAE"
+  },
+  {
+    "name": "Asala PR",
+    "email": "info@asala-pr.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "The AM Collective",
+    "email": "hello@theamcollective.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Fekra",
+    "email": "info@fekracomms.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Oxygen8",
+    "email": "info@oxygen8pr.com",
+    "country": "UAE"
+  },
+  {
+    "name": "XO Consultancy",
+    "email": "info@xoconsultancydubai.com",
+    "country": "UAE"
+  },
+  {
+    "name": "Ghaf Studios",
+    "email": "info@ghafstudios.ae",
+    "country": "UAE"
+  },
+  {
+    "name": "MADA 360",
+    "email": "info@mada360.com",
+    "country": "UAE"
+  },
+  {
+    "name": "3Points",
+    "email": "hello@3points-ad.com",
+    "country": "Saudi"
+  },
+  {
+    "name": "Tales & Heads",
+    "email": "hello@talesandheads.com",
     "country": "UAE"
   }
 ]

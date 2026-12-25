@@ -220,4 +220,32 @@ Weekday wave. 20 attempts, original kit (7,626-byte PDF checked on The Romans an
 | JBH Public Relations | info@ | blocked — no published alternate |
 | PNG Saudi Arabia | info@ | sent |
 
-Held for a later day, not sent: The PR Code `info@` (published, never mailed).
+Held for a later day, not sent: The PR Code `info@` (published, never mailed). Sent Fri 25 Dec.
+
+## New-only wave (25 Dec 2026) — never emailed before
+Weekday wave. 20 attempts, original kit (7,626-byte PDF checked on The PR Code and 3Points sends). One bounce retry: Tales & Heads `hello@` after the 13 Dec `mazeen.alkhatib@` block. Desk had never received the pitch.
+
+| Agency | Email | Result |
+|---|---|---|
+| The PR Code | info@ | sent |
+| HumYnd | hello@ | sent |
+| Valkyrie | info@ | sent |
+| Hashta Media | info@ | blocked — relay access denied, no published alternate |
+| PrimaKSA | pr@ | sent |
+| LOUD | info@ | sent |
+| BrandStory | info@ | sent |
+| Blitz PR | connect@ | sent |
+| Oasis Dune | Business@ | sent |
+| Tales & Heads | hello@ | sent — bounce retry |
+| Imago | info@ | sent |
+| Launch | info@ | sent |
+| Asala PR | info@ | sent |
+| The AM Collective | hello@ | sent |
+| Fekra | info@ | sent |
+| Oxygen8 | info@ | sent |
+| XO Consultancy | info@ | sent |
+| Ghaf Studios | info@ | sent |
+| MADA 360 | info@ | sent |
+| 3Points | hello@ | sent |
+
+Skipped: Place Communications (already mailed 16 Dec), Acorn Strategy (already mailed 17 Dec), Boutique PR / Legends / Boysenberry (already mailed), Conclusive (demo-style contact page, not used).
