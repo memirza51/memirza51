@@ -1,142 +1,142 @@
 [
   {
-    "email": "info@theprcode.com",
-    "name": "The PR Code",
+    "email": "hello@manaraglobal.com",
+    "name": "Manara Global",
+    "country": "UAE",
+    "angle": "Abu Dhabi and Dubai strategic communications",
+    "result": "sent"
+  },
+  {
+    "email": "info@the528group.com",
+    "name": "The 528 Group",
+    "country": "Saudi",
+    "angle": "Riyadh and Jeddah PR — bounced, no published alternate",
+    "result": "bounce"
+  },
+  {
+    "email": "hello@evolvcommunications.com",
+    "name": "Evolv Communications",
     "country": "UAE",
     "angle": "Dubai PR",
     "result": "sent"
   },
   {
-    "email": "hello@humynd.com",
-    "name": "HumYnd",
+    "email": "hello@shabang.ae",
+    "name": "Shabang",
+    "country": "UAE",
+    "angle": "Abu Dhabi media relations",
+    "result": "sent"
+  },
+  {
+    "email": "hello@marca.ae",
+    "name": "Marca",
+    "country": "UAE",
+    "angle": "UAE and Saudi press office",
+    "result": "sent"
+  },
+  {
+    "email": "info@nncpr.com",
+    "name": "NNC",
+    "country": "UAE",
+    "angle": "Sharjah PR",
+    "result": "sent"
+  },
+  {
+    "email": "hello@chaptersixconsulting.com",
+    "name": "Chapter6",
+    "country": "UAE",
+    "angle": "Dubai hospitality PR",
+    "result": "sent"
+  },
+  {
+    "email": "info@afaqmedia.com",
+    "name": "AFAQ Media",
+    "country": "Saudi",
+    "angle": "Dammam and Riyadh PR",
+    "result": "sent"
+  },
+  {
+    "email": "info@hoc.ae",
+    "name": "HOC",
+    "country": "UAE",
+    "angle": "Dubai media relations",
+    "result": "sent"
+  },
+  {
+    "email": "info@kadstudios.ae",
+    "name": "KAD Studios",
+    "country": "UAE",
+    "angle": "Dubai PR",
+    "result": "sent"
+  },
+  {
+    "email": "info@mediabridge.ae",
+    "name": "Media Bridge",
+    "country": "UAE",
+    "angle": "Dubai healthcare PR",
+    "result": "sent"
+  },
+  {
+    "email": "contact@thelimelight.global",
+    "name": "The Limelight Global",
+    "country": "UAE",
+    "angle": "Ras Al Khaimah communications",
+    "result": "sent"
+  },
+  {
+    "email": "info@thesparkmedia.ae",
+    "name": "The Spark Media",
+    "country": "UAE",
+    "angle": "Sharjah PR and branding",
+    "result": "sent"
+  },
+  {
+    "email": "hello@thebrillcollective.com",
+    "name": "The Brill Collective",
+    "country": "UAE",
+    "angle": "Dubai and Abu Dhabi communications",
+    "result": "sent"
+  },
+  {
+    "email": "hello@thecommunicationsworks.com",
+    "name": "The Communications Works",
+    "country": "UAE",
+    "angle": "Dubai communications",
+    "result": "sent"
+  },
+  {
+    "email": "info@brandcodeinc.com",
+    "name": "BrandCode",
+    "country": "Saudi",
+    "angle": "Jeddah and Riyadh communications",
+    "result": "sent"
+  },
+  {
+    "email": "hello@allstellarconsulting.com",
+    "name": "Stellar Consulting",
     "country": "UAE",
     "angle": "Dubai strategic communications",
     "result": "sent"
   },
   {
-    "email": "info@valkyrie.ae",
-    "name": "Valkyrie",
+    "email": "hello@weareexample.com",
+    "name": "We Are Example",
+    "country": "UAE",
+    "angle": "Dubai earned media and PR",
+    "result": "sent"
+  },
+  {
+    "email": "hello@wearehivemind.com",
+    "name": "HiveMind",
     "country": "UAE",
     "angle": "Dubai PR",
     "result": "sent"
   },
   {
-    "email": "info@hashta-media.com",
-    "name": "Hashta Media",
-    "country": "UAE",
-    "angle": "Abu Dhabi communications \u2014 blocked, no published alternate",
-    "result": "bounce"
-  },
-  {
-    "email": "pr@primaksa.com",
-    "name": "PrimaKSA",
-    "country": "Saudi",
-    "angle": "Jeddah Riyadh Dammam PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@weareloud.ae",
-    "name": "LOUD",
-    "country": "UAE",
-    "angle": "Dubai PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@brandstory.ae",
-    "name": "BrandStory",
-    "country": "UAE",
-    "angle": "Dubai digital PR",
-    "result": "sent"
-  },
-  {
-    "email": "connect@blitzcomms.ae",
-    "name": "Blitz PR",
-    "country": "UAE",
-    "angle": "Dubai communications",
-    "result": "sent"
-  },
-  {
-    "email": "Business@oasisdune.com",
-    "name": "Oasis Dune",
-    "country": "Saudi/UAE",
-    "angle": "Riyadh and Abu Dhabi strategic communications",
-    "result": "sent"
-  },
-  {
-    "email": "hello@talesandheads.com",
-    "name": "Tales & Heads",
-    "country": "UAE",
-    "angle": "Dubai and Abu Dhabi \u2014 bounce retry to published hello@",
-    "result": "sent"
-  },
-  {
-    "email": "info@imagoprc.com",
-    "name": "Imago",
-    "country": "UAE",
-    "angle": "Abu Dhabi PR and marketing",
-    "result": "sent"
-  },
-  {
-    "email": "info@wearelaunch.agency",
-    "name": "Launch",
-    "country": "UAE",
-    "angle": "Abu Dhabi strategic communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@asala-pr.com",
-    "name": "Asala PR",
-    "country": "Saudi",
-    "angle": "Saudi PR",
-    "result": "sent"
-  },
-  {
-    "email": "hello@theamcollective.com",
-    "name": "The AM Collective",
-    "country": "UAE",
-    "angle": "Dubai communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@fekracomms.com",
-    "name": "Fekra",
-    "country": "UAE",
-    "angle": "Dubai PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@oxygen8pr.com",
-    "name": "Oxygen8",
-    "country": "UAE",
-    "angle": "Dubai PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@xoconsultancydubai.com",
-    "name": "XO Consultancy",
-    "country": "UAE",
-    "angle": "Dubai PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@ghafstudios.ae",
-    "name": "Ghaf Studios",
+    "email": "nabila@nsquarez.com",
+    "name": "Nsquarez",
     "country": "UAE",
     "angle": "Abu Dhabi PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@mada360.com",
-    "name": "MADA 360",
-    "country": "UAE",
-    "angle": "Dubai PR",
-    "result": "sent"
-  },
-  {
-    "email": "hello@3points-ad.com",
-    "name": "3Points",
-    "country": "Saudi",
-    "angle": "Riyadh and Jeddah marketing",
     "result": "sent"
   }
 ]
