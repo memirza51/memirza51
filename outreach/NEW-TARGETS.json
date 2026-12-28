@@ -1,142 +1,142 @@
 [
   {
-    "email": "hello@manaraglobal.com",
-    "name": "Manara Global",
+    "email": "niamh@notabenecomms.com",
+    "name": "Nota Bene",
     "country": "UAE",
-    "angle": "Abu Dhabi and Dubai strategic communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@the528group.com",
-    "name": "The 528 Group",
-    "country": "Saudi",
-    "angle": "Riyadh and Jeddah PR — bounced, no published alternate",
+    "angle": "Dubai founder-led communications",
     "result": "bounce"
   },
   {
-    "email": "hello@evolvcommunications.com",
-    "name": "Evolv Communications",
+    "email": "hello@duxtoncollective.com",
+    "name": "Duxton Collective",
     "country": "UAE",
-    "angle": "Dubai PR",
+    "angle": "Abu Dhabi luxury travel and hospitality PR",
     "result": "sent"
   },
   {
-    "email": "hello@shabang.ae",
-    "name": "Shabang",
-    "country": "UAE",
-    "angle": "Abu Dhabi media relations",
-    "result": "sent"
-  },
-  {
-    "email": "hello@marca.ae",
-    "name": "Marca",
-    "country": "UAE",
-    "angle": "UAE and Saudi press office",
-    "result": "sent"
-  },
-  {
-    "email": "info@nncpr.com",
-    "name": "NNC",
-    "country": "UAE",
-    "angle": "Sharjah PR",
-    "result": "sent"
-  },
-  {
-    "email": "hello@chaptersixconsulting.com",
-    "name": "Chapter6",
-    "country": "UAE",
-    "angle": "Dubai hospitality PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@afaqmedia.com",
-    "name": "AFAQ Media",
+    "email": "info@steps-ksa.com",
+    "name": "Steps",
     "country": "Saudi",
-    "angle": "Dammam and Riyadh PR",
+    "angle": "Jeddah growth and performance marketing",
     "result": "sent"
   },
   {
-    "email": "info@hoc.ae",
-    "name": "HOC",
+    "email": "info@credocomms.com",
+    "name": "Credo Communications",
     "country": "UAE",
-    "angle": "Dubai media relations",
+    "angle": "Abu Dhabi strategic communications",
     "result": "sent"
   },
   {
-    "email": "info@kadstudios.ae",
-    "name": "KAD Studios",
+    "email": "hello@wowsocial.ae",
+    "name": "WOW Social",
     "country": "UAE",
-    "angle": "Dubai PR",
-    "result": "sent"
+    "angle": "Abu Dhabi and Dubai digital and social",
+    "result": "partial"
   },
   {
-    "email": "info@mediabridge.ae",
-    "name": "Media Bridge",
-    "country": "UAE",
-    "angle": "Dubai healthcare PR",
-    "result": "sent"
-  },
-  {
-    "email": "contact@thelimelight.global",
-    "name": "The Limelight Global",
-    "country": "UAE",
-    "angle": "Ras Al Khaimah communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@thesparkmedia.ae",
-    "name": "The Spark Media",
-    "country": "UAE",
-    "angle": "Sharjah PR and branding",
-    "result": "sent"
-  },
-  {
-    "email": "hello@thebrillcollective.com",
-    "name": "The Brill Collective",
-    "country": "UAE",
-    "angle": "Dubai and Abu Dhabi communications",
-    "result": "sent"
-  },
-  {
-    "email": "hello@thecommunicationsworks.com",
-    "name": "The Communications Works",
-    "country": "UAE",
-    "angle": "Dubai communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@brandcodeinc.com",
-    "name": "BrandCode",
+    "email": "riyadh@kijamii.com",
+    "name": "Kijamii",
     "country": "Saudi",
-    "angle": "Jeddah and Riyadh communications",
+    "angle": "Riyadh office",
     "result": "sent"
   },
   {
-    "email": "hello@allstellarconsulting.com",
-    "name": "Stellar Consulting",
+    "email": "info@impactbbdo.ae",
+    "name": "Impact BBDO",
     "country": "UAE",
-    "angle": "Dubai strategic communications",
+    "angle": "Dubai integrated agency",
     "result": "sent"
   },
   {
-    "email": "hello@weareexample.com",
-    "name": "We Are Example",
+    "email": "info@thinktechpr.com",
+    "name": "ThinkTech PR",
     "country": "UAE",
-    "angle": "Dubai earned media and PR",
+    "angle": "Dubai technology and B2B communications",
     "result": "sent"
   },
   {
-    "email": "hello@wearehivemind.com",
-    "name": "HiveMind",
+    "email": "info@insiderpr.com",
+    "name": "Insider PR",
     "country": "UAE",
-    "angle": "Dubai PR",
+    "angle": "Dubai Media City press office, UAE and Saudi",
     "result": "sent"
   },
   {
-    "email": "nabila@nsquarez.com",
-    "name": "Nsquarez",
+    "email": "karen@legourmonde.com",
+    "name": "Gourmonde",
     "country": "UAE",
-    "angle": "Abu Dhabi PR",
+    "angle": "Dubai F&B PR",
+    "result": "sent"
+  },
+  {
+    "email": "hello@mintand.co",
+    "name": "Mint & Co.",
+    "country": "UAE",
+    "angle": "Dubai real estate PR",
+    "result": "sent"
+  },
+  {
+    "email": "info@webbox.ae",
+    "name": "WebBox",
+    "country": "UAE",
+    "angle": "Dubai property PR",
+    "result": "sent"
+  },
+  {
+    "email": "contact@theprcircle.com",
+    "name": "The PR Circle",
+    "country": "UAE",
+    "angle": "Dubai PR and events",
+    "result": "sent"
+  },
+  {
+    "email": "sean@salientksa.com",
+    "name": "Salient",
+    "country": "Saudi",
+    "angle": "Riyadh communications for Saudi organisations",
+    "result": "sent"
+  },
+  {
+    "email": "contact@aarkmarketing.com",
+    "name": "AARK Marketing",
+    "country": "UAE",
+    "angle": "Dubai PR and digital marketing",
+    "result": "sent"
+  },
+  {
+    "email": "sahil@kahani.ae",
+    "name": "Kahani",
+    "country": "UAE",
+    "angle": "Dubai storytelling-led PR for F&B and lifestyle",
+    "result": "sent"
+  },
+  {
+    "email": "info@unlock23.com",
+    "name": "Unlock23",
+    "country": "UAE",
+    "angle": "DMCC blockchain and fintech PR",
+    "result": "sent"
+  },
+  {
+    "email": "business@womedia.co",
+    "name": "White Ocean Media",
+    "country": "UAE",
+    "angle": "Dubai Silicon Oasis PR",
+    "result": "sent"
+  },
+  {
+    "email": "hi@bassmat.com",
+    "name": "Bassmat",
+    "country": "Saudi",
+    "angle": "Saudi creative and digital agency",
+    "result": "sent"
+  },
+  {
+    "email": "hello@conquista.co",
+    "name": "Conquista PR",
+    "country": "UAE",
+    "angle": "Dubai Web3 and emerging-tech communications",
     "result": "sent"
   }
 ]

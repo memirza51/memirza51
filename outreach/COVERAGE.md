@@ -249,3 +249,31 @@ Weekday wave. 20 attempts, original kit (7,626-byte PDF checked on The PR Code a
 | 3Points | hello@ | sent |
 
 Skipped: Place Communications (already mailed 16 Dec), Acorn Strategy (already mailed 17 Dec), Boutique PR / Legends / Boysenberry (already mailed), Conclusive (demo-style contact page, not used).
+
+## New-only wave (28 Dec 2026) — never emailed before
+Weekday wave. 20 attempts, original kit (7,626-byte PDF checked on the Nota Bene send). Every desk checked against CRM files and a Gmail Sent domain search before sending. CTA: a release sent today can run Monday 4 Jan.
+
+| Agency | Email | Result |
+|---|---|---|
+| Nota Bene | niamh@ | bounced — 554 mailbox rejected, no published alternate |
+| Duxton Collective | hello@ | sent |
+| Steps | info@ | sent |
+| Credo Communications | info@ | sent |
+| WOW Social | hello@ | sent — group forward bounced for two members |
+| Kijamii | riyadh@ | sent |
+| Impact BBDO | info@ | sent |
+| ThinkTech PR | info@ | sent |
+| Insider PR | info@ | sent |
+| Gourmonde | karen@ | sent |
+| Mint & Co. | hello@ | sent |
+| WebBox | info@ | sent |
+| The PR Circle | contact@ | sent |
+| Salient | sean@ | sent |
+| AARK Marketing | contact@ | sent |
+| Kahani | sahil@ | sent |
+| Unlock23 | info@ | sent |
+| White Ocean Media | business@ | sent |
+| Bassmat | hi@ | sent |
+| Conquista PR | hello@ | sent |
+
+Skipped after the Gmail Sent check (mailed 3–10 Dec but missing from repo files): Duke+Mir, Luna PR, Coral Coast PR, Iris PR, Media Mantra. Also skipped: Quill Comms (UK coaching firm, not the Gulf Quill), A2Z Media Group (no Gulf location on site), Four (same desk as Four Communications), 9Yards (only published contact is the UK office), Eighty Six Media (inbox not confirmed on page).
