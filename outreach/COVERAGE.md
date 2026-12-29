@@ -277,3 +277,31 @@ Weekday wave. 20 attempts, original kit (7,626-byte PDF checked on the Nota Bene
 | Conquista PR | hello@ | sent |
 
 Skipped after the Gmail Sent check (mailed 3–10 Dec but missing from repo files): Duke+Mir, Luna PR, Coral Coast PR, Iris PR, Media Mantra. Also skipped: Quill Comms (UK coaching firm, not the Gulf Quill), A2Z Media Group (no Gulf location on site), Four (same desk as Four Communications), 9Yards (only published contact is the UK office), Eighty Six Media (inbox not confirmed on page).
+
+## New-only wave (29 Dec 2026) — never emailed before
+Weekday wave. 20 attempts, original kit (7,626-byte PDF checked on the Health Engage send). Every desk checked against CRM files and a Gmail Sent domain search before sending. CTA: a release sent today can run Monday 4 Jan.
+
+| Agency | Email | Result |
+|---|---|---|
+| Health Engage | contact@ | sent |
+| FINPR | info@ | sent |
+| HODL | team@ | sent |
+| Amdasa | info@ | sent |
+| WorldEye | info@ | sent |
+| Petrie PR | aya@ | sent — automatic reply, out of office, no return date |
+| GSPR | gee@ | sent |
+| Perspective | hello@ | sent |
+| Organic | info@ | sent |
+| Stoics PR | welcome@ | sent |
+| Almazr | hayyak@ | sent |
+| Cre8ve Works | info@ | bounced — 550 5.1.1, site publishes only that inbox |
+| Moris Media | business@ | sent |
+| The Spire Media | official@ | sent |
+| Elevata+ | info@ | sent |
+| Communic8 | hello@ | sent |
+| KickStart | hello@ | sent |
+| Ignite | Info@ | sent |
+| Leaders Communications | info@ | sent |
+| KBS Strategies | info@ | sent |
+
+Skipped after the Gmail Sent check (already mailed, missing from repo files): Allo Communications (6 Dec, info@), ADIB PR Agency (3 Dec), QComms (3 Dec). Also skipped: Spark Media on sparkmedia.ae (film bookings, not a PR desk), 217 PR (official site says Middle East, no UAE or Saudi desk on the page), Dune + Palm and The Intersection Advisory (no email confirmed on the live page), 9Yards (link@ still not on the current page), HY Public Relations (government-relations advisory; held), Blackstone (holding page), Hoopoe (parked domain).
