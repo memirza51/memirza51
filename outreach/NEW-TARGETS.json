@@ -1,142 +1,142 @@
 [
   {
-    "email": "niamh@notabenecomms.com",
-    "name": "Nota Bene",
+    "email": "contact@healthengagecomms.com",
+    "name": "Health Engage",
     "country": "UAE",
-    "angle": "Dubai founder-led communications",
+    "angle": "Dubai medical communications",
+    "result": "sent"
+  },
+  {
+    "email": "info@finpr.agency",
+    "name": "FINPR",
+    "country": "UAE",
+    "angle": "Dubai crypto and blockchain PR",
+    "result": "sent"
+  },
+  {
+    "email": "team@hodlpr.com",
+    "name": "HODL",
+    "country": "UAE",
+    "angle": "Dubai Web3 PR",
+    "result": "sent"
+  },
+  {
+    "email": "info@amdasa.ae",
+    "name": "Amdasa",
+    "country": "UAE",
+    "angle": "Dubai PR and marketing",
+    "result": "sent"
+  },
+  {
+    "email": "info@worldeye-me.ae",
+    "name": "WorldEye",
+    "country": "UAE",
+    "angle": "Dubai PR",
+    "result": "sent"
+  },
+  {
+    "email": "aya@petriepr.com",
+    "name": "Petrie PR",
+    "country": "UAE",
+    "angle": "Dubai luxury lifestyle PR",
+    "result": "sent"
+  },
+  {
+    "email": "gee@gs-pr.com",
+    "name": "GSPR",
+    "country": "UAE",
+    "angle": "Dubai lifestyle and luxury PR",
+    "result": "sent"
+  },
+  {
+    "email": "hello@perspectiveintl.com",
+    "name": "Perspective",
+    "country": "Saudi",
+    "angle": "Jeddah marketing communications",
+    "result": "sent"
+  },
+  {
+    "email": "info@organic.sa",
+    "name": "Organic",
+    "country": "Saudi",
+    "angle": "Jeddah PR and events",
+    "result": "sent"
+  },
+  {
+    "email": "welcome@stoics.sa",
+    "name": "Stoics PR",
+    "country": "Saudi",
+    "angle": "Jeddah communications",
+    "result": "sent"
+  },
+  {
+    "email": "hayyak@almazr.com",
+    "name": "Almazr",
+    "country": "UAE",
+    "angle": "Sharjah communications",
+    "result": "sent"
+  },
+  {
+    "email": "info@cre8vew.com",
+    "name": "Cre8ve Works",
+    "country": "UAE",
+    "angle": "Sharjah marketing and PR",
     "result": "bounce"
   },
   {
-    "email": "hello@duxtoncollective.com",
-    "name": "Duxton Collective",
+    "email": "business@morismedia.ae",
+    "name": "Moris Media",
     "country": "UAE",
-    "angle": "Abu Dhabi luxury travel and hospitality PR",
+    "angle": "Dubai PR and marketing",
     "result": "sent"
   },
   {
-    "email": "info@steps-ksa.com",
-    "name": "Steps",
+    "email": "official@thespiremedia.com",
+    "name": "The Spire Media",
+    "country": "UAE",
+    "angle": "UAE marketing and PR",
+    "result": "sent"
+  },
+  {
+    "email": "info@elevataplus.com",
+    "name": "Elevata+",
     "country": "Saudi",
-    "angle": "Jeddah growth and performance marketing",
+    "angle": "Al Khobar communications",
     "result": "sent"
   },
   {
-    "email": "info@credocomms.com",
-    "name": "Credo Communications",
+    "email": "hello@communic8pr.com",
+    "name": "Communic8",
+    "country": "UAE",
+    "angle": "Dubai communications",
+    "result": "sent"
+  },
+  {
+    "email": "hello@kickstartme.net",
+    "name": "KickStart",
+    "country": "UAE/Saudi",
+    "angle": "UAE and KSA PR",
+    "result": "sent"
+  },
+  {
+    "email": "Info@ignite-mena.com",
+    "name": "Ignite",
+    "country": "UAE/Saudi",
+    "angle": "KSA and Dubai marketing and PR",
+    "result": "sent"
+  },
+  {
+    "email": "info@leadersprco.com",
+    "name": "Leaders Communications",
+    "country": "UAE",
+    "angle": "Dubai PR",
+    "result": "sent"
+  },
+  {
+    "email": "info@kbsstrategies.com",
+    "name": "KBS Strategies",
     "country": "UAE",
     "angle": "Abu Dhabi strategic communications",
-    "result": "sent"
-  },
-  {
-    "email": "hello@wowsocial.ae",
-    "name": "WOW Social",
-    "country": "UAE",
-    "angle": "Abu Dhabi and Dubai digital and social",
-    "result": "partial"
-  },
-  {
-    "email": "riyadh@kijamii.com",
-    "name": "Kijamii",
-    "country": "Saudi",
-    "angle": "Riyadh office",
-    "result": "sent"
-  },
-  {
-    "email": "info@impactbbdo.ae",
-    "name": "Impact BBDO",
-    "country": "UAE",
-    "angle": "Dubai integrated agency",
-    "result": "sent"
-  },
-  {
-    "email": "info@thinktechpr.com",
-    "name": "ThinkTech PR",
-    "country": "UAE",
-    "angle": "Dubai technology and B2B communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@insiderpr.com",
-    "name": "Insider PR",
-    "country": "UAE",
-    "angle": "Dubai Media City press office, UAE and Saudi",
-    "result": "sent"
-  },
-  {
-    "email": "karen@legourmonde.com",
-    "name": "Gourmonde",
-    "country": "UAE",
-    "angle": "Dubai F&B PR",
-    "result": "sent"
-  },
-  {
-    "email": "hello@mintand.co",
-    "name": "Mint & Co.",
-    "country": "UAE",
-    "angle": "Dubai real estate PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@webbox.ae",
-    "name": "WebBox",
-    "country": "UAE",
-    "angle": "Dubai property PR",
-    "result": "sent"
-  },
-  {
-    "email": "contact@theprcircle.com",
-    "name": "The PR Circle",
-    "country": "UAE",
-    "angle": "Dubai PR and events",
-    "result": "sent"
-  },
-  {
-    "email": "sean@salientksa.com",
-    "name": "Salient",
-    "country": "Saudi",
-    "angle": "Riyadh communications for Saudi organisations",
-    "result": "sent"
-  },
-  {
-    "email": "contact@aarkmarketing.com",
-    "name": "AARK Marketing",
-    "country": "UAE",
-    "angle": "Dubai PR and digital marketing",
-    "result": "sent"
-  },
-  {
-    "email": "sahil@kahani.ae",
-    "name": "Kahani",
-    "country": "UAE",
-    "angle": "Dubai storytelling-led PR for F&B and lifestyle",
-    "result": "sent"
-  },
-  {
-    "email": "info@unlock23.com",
-    "name": "Unlock23",
-    "country": "UAE",
-    "angle": "DMCC blockchain and fintech PR",
-    "result": "sent"
-  },
-  {
-    "email": "business@womedia.co",
-    "name": "White Ocean Media",
-    "country": "UAE",
-    "angle": "Dubai Silicon Oasis PR",
-    "result": "sent"
-  },
-  {
-    "email": "hi@bassmat.com",
-    "name": "Bassmat",
-    "country": "Saudi",
-    "angle": "Saudi creative and digital agency",
-    "result": "sent"
-  },
-  {
-    "email": "hello@conquista.co",
-    "name": "Conquista PR",
-    "country": "UAE",
-    "angle": "Dubai Web3 and emerging-tech communications",
     "result": "sent"
   }
 ]
