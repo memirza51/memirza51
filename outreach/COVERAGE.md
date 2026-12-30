@@ -305,3 +305,57 @@ Weekday wave. 20 attempts, original kit (7,626-byte PDF checked on the Health En
 | KBS Strategies | info@ | sent |
 
 Skipped after the Gmail Sent check (already mailed, missing from repo files): Allo Communications (6 Dec, info@), ADIB PR Agency (3 Dec), QComms (3 Dec). Also skipped: Spark Media on sparkmedia.ae (film bookings, not a PR desk), 217 PR (official site says Middle East, no UAE or Saudi desk on the page), Dune + Palm and The Intersection Advisory (no email confirmed on the live page), 9Yards (link@ still not on the current page), HY Public Relations (government-relations advisory; held), Blackstone (holding page), Hoopoe (parked domain).
+
+## New-only wave (30 Dec 2026) — never emailed before
+Weekday wave. 20 attempts (12 UAE, 8 Saudi), original kit (7,626-byte PDF checked on the Budgie PR send). Every desk checked against CRM files and a Gmail Sent domain search before sending. CTA: a release sent today can run Monday 4 Jan.
+
+| Agency | Email | Result |
+|---|---|---|
+| Budgie PR | hello@ | sent |
+| The Connect PR Agency | contact@ | sent |
+| THC & Partners | info@ | sent |
+| Capital Gate Advisors | info@ | sent |
+| Jensen Matthews PR | business@ | sent |
+| Foundry & Form | info@ | sent |
+| Kensho | info@ | sent |
+| CM Communications | enquiries@ | sent |
+| Black Watch Communications | info@ | sent |
+| Evergreen Communications | hello@ | sent |
+| Sorrana | info@ | sent |
+| The House of Alchemy | hello@ | sent |
+| Dimensions PR | info@ | sent |
+| Reputation House | info@ | sent |
+| Boxes | info@ | sent |
+| DRB | info@ | sent |
+| SEMARTI | info@ | sent |
+| Business Insights Global | info@ | bounced — address not found, site publishes only that inbox |
+| Shemagh | info@ | sent |
+| Trend DC | bd@ | sent |
+
+Marca `hello@` (26 Dec) bounced; the notice was in spam. No published alternate.
+Skipped after the Gmail Sent check (already mailed, missing from repo files): Virtue PR and Marketing (3 Dec), ComCo MEA (7 Dec), Coffee Communications (7 and 10 Dec), Bayan Alzahabi (10 Dec). Also skipped: RAIYN (group behind Brazen MENA, Cicero & Bernay, Salient and SOCIALEYEZ), Elaqah Media (redirects to Elaqat, already mailed), Genius PR (no email), Marilyn PR (crypto community growth and paid distribution), POSITION Communications (one-person UK consultancy), Brandmoxie (no clear UAE address), Pyramedia Group (only inbox sits under a careers-style "work inquiries" line).
+
+### Held for the next wave — found 30 Dec, not sent
+Recheck the page and Gmail Sent before sending.
+
+| Agency | Email | Country | Source |
+|---|---|---|---|
+| Total Communications | tony@totalcompr.ae | UAE | https://totalcompr.ae/contact |
+| Frame Publicity | hello@framepublicity.com | UAE | https://framepublicity.com/ |
+| BFORE Agency | info@bforeagency.com | UAE | https://www.bforeagency.com/contact |
+| Maison Ellyse | info@maisonellyse.com | UAE | https://maisonellyse.com/contact |
+| Galerie Agency | georgina@galerietheagency.com | UAE | https://galerietheagency.com/contact-us/ |
+| nuja inc. | create@nujainc.com | UAE | https://www.nujainc.com/ |
+| AW Enterprises | info@aw-agency.com | UAE | https://www.aw-agency.com/ |
+| Faux Consultancy | info@fauxconsultancy.com | UAE | https://fauxconsultancy.com/contact/ |
+| Oui Shine | info@ouishine.ae | UAE | https://ouishine.ae/ |
+| Artmuse | info@artmuseksa.com | Saudi | https://artmuseksa.com/ |
+| Global Think Group | service@globalthinkgroup.com | Saudi | https://globalthinkgroup.com/ |
+| Sash & Company | contactus@sashandcompany.com | Saudi | https://sashandcompany.com/contact/ |
+| Netaq | info@nco.sa | Saudi | https://www.nco.sa/ |
+| Wahj Communication & Media | info@wahjcm.com | Saudi | https://www.wahjcm.com/public/ |
+| Qudurat Media | info@quduratmedia.com | Saudi | https://quduratmedia.com/ |
+| MNM | info@mnm.sa | Saudi | https://mnm.sa/ |
+| Muaziin | hello@muaziin.sa | Saudi | https://muaziin.sa/ |
+| Zanjbiil | info@zanjbiil.com | Saudi | https://zanjbiil.com/contact-us/ |
+| albrand | hey@albrand.co | Saudi | https://www.albrand.co/contact |
