@@ -335,27 +335,37 @@ Weekday wave. 20 attempts (12 UAE, 8 Saudi), original kit (7,626-byte PDF checke
 Marca `hello@` (26 Dec) bounced; the notice was in spam. No published alternate.
 Skipped after the Gmail Sent check (already mailed, missing from repo files): Virtue PR and Marketing (3 Dec), ComCo MEA (7 Dec), Coffee Communications (7 and 10 Dec), Bayan Alzahabi (10 Dec). Also skipped: RAIYN (group behind Brazen MENA, Cicero & Bernay, Salient and SOCIALEYEZ), Elaqah Media (redirects to Elaqat, already mailed), Genius PR (no email), Marilyn PR (crypto community growth and paid distribution), POSITION Communications (one-person UK consultancy), Brandmoxie (no clear UAE address), Pyramedia Group (only inbox sits under a careers-style "work inquiries" line).
 
-### Held for the next wave — found 30 Dec, not sent
+## New-only wave (31 Dec 2026) — never emailed before
+Weekday wave. 20 attempts (10 UAE, 10 Saudi), original kit (7,626-byte PDF checked on the albrand send). Every desk checked against CRM files and a Gmail Sent domain search before sending. CTA: a release sent today can run Monday 4 Jan.
+
+| Agency | Email | Result |
+|---|---|---|
+| Total Communications | tony@ | sent — auto-reply, annual leave until 4 Jan |
+| Frame Publicity | hello@ | sent |
+| BFORE Agency | teams@ | sent — PR enquiries inbox; info@ is new business |
+| Maison Ellyse | info@ | sent |
+| Galerie Agency | georgina@ | sent — info@ is also published |
+| nuja inc. | create@ | sent |
+| AW Enterprises | info@ | sent |
+| Faux Consultancy | info@ | sent |
+| Oui Shine | info@ | sent |
+| BIZ COM | info@ | sent |
+| Artmuse | info@ | sent |
+| Global Think Group | service@ | sent |
+| Sash & Company | contactus@ | sent |
+| Netaq | info@ | sent |
+| Wahj Communication & Media | info@ | sent |
+| Qudurat Media | info@ | sent |
+| MNM | info@ | sent |
+| Muaziin | hello@ | sent |
+| Zanjbiil | info@ | sent |
+| albrand | hey@ | sent |
+
+The 30 Dec held list was rechecked on the official pages and in Gmail Sent, then sent. BFORE went to `teams@`, the published PR enquiries inbox.
+
+### Held for the next wave — found 31 Dec, not sent
 Recheck the page and Gmail Sent before sending.
 
 | Agency | Email | Country | Source |
 |---|---|---|---|
-| Total Communications | tony@totalcompr.ae | UAE | https://totalcompr.ae/contact |
-| Frame Publicity | hello@framepublicity.com | UAE | https://framepublicity.com/ |
-| BFORE Agency | info@bforeagency.com | UAE | https://www.bforeagency.com/contact |
-| Maison Ellyse | info@maisonellyse.com | UAE | https://maisonellyse.com/contact |
-| Galerie Agency | georgina@galerietheagency.com | UAE | https://galerietheagency.com/contact-us/ |
-| nuja inc. | create@nujainc.com | UAE | https://www.nujainc.com/ |
-| AW Enterprises | info@aw-agency.com | UAE | https://www.aw-agency.com/ |
-| Faux Consultancy | info@fauxconsultancy.com | UAE | https://fauxconsultancy.com/contact/ |
-| Oui Shine | info@ouishine.ae | UAE | https://ouishine.ae/ |
-| Artmuse | info@artmuseksa.com | Saudi | https://artmuseksa.com/ |
-| Global Think Group | service@globalthinkgroup.com | Saudi | https://globalthinkgroup.com/ |
-| Sash & Company | contactus@sashandcompany.com | Saudi | https://sashandcompany.com/contact/ |
-| Netaq | info@nco.sa | Saudi | https://www.nco.sa/ |
-| Wahj Communication & Media | info@wahjcm.com | Saudi | https://www.wahjcm.com/public/ |
-| Qudurat Media | info@quduratmedia.com | Saudi | https://quduratmedia.com/ |
-| MNM | info@mnm.sa | Saudi | https://mnm.sa/ |
-| Muaziin | hello@muaziin.sa | Saudi | https://muaziin.sa/ |
-| Zanjbiil | info@zanjbiil.com | Saudi | https://zanjbiil.com/contact-us/ |
-| albrand | hey@albrand.co | Saudi | https://www.albrand.co/contact |
+| Innova Group | info@innovagroup.co.ae | UAE | https://innovagroup.co.ae/marketing/ |

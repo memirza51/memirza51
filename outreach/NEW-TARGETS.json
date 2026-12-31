@@ -1,142 +1,22 @@
 [
-  {
-    "email": "hello@budgiepr.com",
-    "name": "Budgie PR",
-    "country": "UAE",
-    "angle": "Dubai PR",
-    "result": "sent"
-  },
-  {
-    "email": "contact@theconnect.ae",
-    "name": "The Connect PR Agency",
-    "country": "UAE",
-    "angle": "Dubai PR and reputation",
-    "result": "sent"
-  },
-  {
-    "email": "info@thcandpartners.com",
-    "name": "THC & Partners",
-    "country": "UAE",
-    "angle": "Dubai B2B PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@capitalgate-advisors.com",
-    "name": "Capital Gate Advisors",
-    "country": "UAE",
-    "angle": "Dubai financial communications",
-    "result": "sent"
-  },
-  {
-    "email": "business@jensenmatthews.com",
-    "name": "Jensen Matthews PR",
-    "country": "UAE",
-    "angle": "UAE financial and fintech PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@foundryandform.co",
-    "name": "Foundry & Form",
-    "country": "UAE",
-    "angle": "Dubai B2B communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@kenshocom.com",
-    "name": "Kensho",
-    "country": "UAE",
-    "angle": "GCC communications",
-    "result": "sent"
-  },
-  {
-    "email": "enquiries@cm-comms.com",
-    "name": "CM Communications",
-    "country": "UAE",
-    "angle": "Dubai luxury PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@blackwatchcomms.com",
-    "name": "Black Watch Communications",
-    "country": "UAE",
-    "angle": "Dubai PR and marketing",
-    "result": "sent"
-  },
-  {
-    "email": "hello@evergreencommunications.me",
-    "name": "Evergreen Communications",
-    "country": "UAE",
-    "angle": "Dubai PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@sorrana.com",
-    "name": "Sorrana",
-    "country": "UAE",
-    "angle": "Dubai brand and communications",
-    "result": "sent"
-  },
-  {
-    "email": "hello@thehouseofalchemy.co",
-    "name": "The House of Alchemy",
-    "country": "UAE",
-    "angle": "Dubai marketing and communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@dpra.sa",
-    "name": "Dimensions PR",
-    "country": "Saudi",
-    "angle": "Riyadh PR",
-    "result": "sent"
-  },
-  {
-    "email": "info@rhouse.sa",
-    "name": "Reputation House",
-    "country": "Saudi",
-    "angle": "Riyadh PR and reputation",
-    "result": "sent"
-  },
-  {
-    "email": "info@boxesic.com",
-    "name": "Boxes",
-    "country": "Saudi",
-    "angle": "Riyadh strategic communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@drbc.sa",
-    "name": "DRB",
-    "country": "Saudi",
-    "angle": "Riyadh strategic communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@semarti.com",
-    "name": "SEMARTI",
-    "country": "Saudi",
-    "angle": "Jeddah PR and communications",
-    "result": "sent"
-  },
-  {
-    "email": "info@businessinsightsglobal.com",
-    "name": "Business Insights Global",
-    "country": "Saudi",
-    "angle": "Riyadh strategic communications",
-    "result": "bounce"
-  },
-  {
-    "email": "info@shemagh.sa",
-    "name": "Shemagh",
-    "country": "Saudi",
-    "angle": "Riyadh integrated communications",
-    "result": "sent"
-  },
-  {
-    "email": "bd@trenddc.com",
-    "name": "Trend DC",
-    "country": "Saudi",
-    "angle": "Riyadh communications and PR",
-    "result": "sent"
-  }
+  {"email": "tony@totalcompr.ae", "name": "Total Communications", "country": "UAE", "angle": "Dubai communications", "result": "sent"},
+  {"email": "hello@framepublicity.com", "name": "Frame Publicity", "country": "UAE", "angle": "Dubai PR", "result": "sent"},
+  {"email": "teams@bforeagency.com", "name": "BFORE Agency", "country": "UAE", "angle": "Dubai beauty and wellness PR", "result": "sent"},
+  {"email": "info@maisonellyse.com", "name": "Maison Ellyse", "country": "UAE", "angle": "Dubai luxury PR", "result": "sent"},
+  {"email": "georgina@galerietheagency.com", "name": "Galerie Agency", "country": "UAE", "angle": "Dubai luxury communications", "result": "sent"},
+  {"email": "create@nujainc.com", "name": "nuja inc.", "country": "UAE", "angle": "Dubai brand marketing and PR", "result": "sent"},
+  {"email": "info@aw-agency.com", "name": "AW Enterprises", "country": "UAE", "angle": "Dubai F&B PR", "result": "sent"},
+  {"email": "info@fauxconsultancy.com", "name": "Faux Consultancy", "country": "UAE", "angle": "Dubai luxury communications", "result": "sent"},
+  {"email": "info@ouishine.ae", "name": "Oui Shine", "country": "UAE", "angle": "Dubai marketing and PR", "result": "sent"},
+  {"email": "info@bizcom.ae", "name": "BIZ COM", "country": "UAE", "angle": "Dubai communications", "result": "sent"},
+  {"email": "info@artmuseksa.com", "name": "Artmuse", "country": "Saudi", "angle": "Riyadh communications and media", "result": "sent"},
+  {"email": "service@globalthinkgroup.com", "name": "Global Think Group", "country": "Saudi", "angle": "Riyadh communications", "result": "sent"},
+  {"email": "contactus@sashandcompany.com", "name": "Sash & Company", "country": "Saudi", "angle": "strategic communications", "result": "sent"},
+  {"email": "info@nco.sa", "name": "Netaq", "country": "Saudi", "angle": "Jeddah public relations", "result": "sent"},
+  {"email": "info@wahjcm.com", "name": "Wahj Communication & Media", "country": "Saudi", "angle": "Jeddah communications", "result": "sent"},
+  {"email": "info@quduratmedia.com", "name": "Qudurat Media", "country": "Saudi", "angle": "Riyadh communications", "result": "sent"},
+  {"email": "info@mnm.sa", "name": "MNM", "country": "Saudi", "angle": "Riyadh public relations", "result": "sent"},
+  {"email": "hello@muaziin.sa", "name": "Muaziin", "country": "Saudi", "angle": "Riyadh marketing and communications", "result": "sent"},
+  {"email": "info@zanjbiil.com", "name": "Zanjbiil", "country": "Saudi", "angle": "Riyadh marketing and media centres", "result": "sent"},
+  {"email": "hey@albrand.co", "name": "albrand", "country": "Saudi", "angle": "Riyadh marketing and communications", "result": "sent"}
 ]
