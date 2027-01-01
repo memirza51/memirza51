@@ -369,3 +369,32 @@ Recheck the page and Gmail Sent before sending.
 | Agency | Email | Country | Source |
 |---|---|---|---|
 | Innova Group | info@innovagroup.co.ae | UAE | https://innovagroup.co.ae/marketing/ |
+
+Sent Fri 1 Jan after the page and Gmail Sent were rechecked.
+
+## 1 Jan 2027 wave — never-emailed desks
+
+| Agency | Email | Result |
+|---|---|---|
+| Innova Group | info@ | sent |
+| The Muse | hello@ | sent |
+| Marqers | info@ | sent |
+| Strategico | info@ | sent |
+| Engage Marketing Solutions | info@ | sent |
+| Mojo Strategic Advisors | info@ | sent |
+| Flexe.io | welcome@ | sent |
+| intouch | info@ | sent |
+| Hekayet Hadaf | info@ | sent |
+| Digital & Savvy | hello@ | sent |
+| Belvedere | info@ | sent |
+| theKOLLAB | info@ | sent |
+| Rekoya | dubai@ | sent |
+| Mahatat | hi@ | sent |
+| Alsayegh | info@ | sent |
+| Hamah | info@ | sent |
+| Surgence Labs | vinh@ | sent |
+| YouYaa | zm@ | sent |
+| NOB | info@ | sent |
+| Flicron | info@ | sent |
+
+Skipped after the Gmail Sent check (already mailed): the names that keep resurfacing in Dubai and Riyadh searches, including Fekra, The PR Code, Epic, Stephen PR, Luna PR, Legends, MARUM, 8Ball, Artcom, PR Arabia, Manara Global, Hashta, Narratives, Absolute CG, MPR, Shamal. Also skipped: Sway Comms (live page is a template, with placeholder attorneys and a second dummy inbox), Cryptic (homepage does not publish an inbox), Content Plus (site is a parked page), Power Summit (manpower and business setup), Mayadeen (events only), Media Trends (site error, inbox not confirmed on a live page), Castleforbes (site error), Madeed and Sahwa (official pages did not load), Shakespeare Communications (do not contact).
